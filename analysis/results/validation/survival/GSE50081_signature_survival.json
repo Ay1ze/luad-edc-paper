@@ -1,0 +1,65 @@
+{
+  "label": "GSE50081 adenocarcinoma subgroup OS, 6-gene signature (secondary)",
+  "n": 128,
+  "n_events": 52,
+  "n_high": 64,
+  "n_low": 64,
+  "n_events_high": 34,
+  "n_events_low": 18,
+  "logrank_p": 0.001858452975729228,
+  "logrank_test_statistic": 9.684338359590152,
+  "univariate_cox_binary": {
+    "model": "GSE50081 adenocarcinoma subgroup OS, 6-gene signature (secondary): univariate Cox, median split",
+    "n": 128,
+    "n_events": 52,
+    "covariates": [
+      "high"
+    ],
+    "converged": true,
+    "coefficients": {
+      "high": {
+        "HR": 2.4120378506810303,
+        "HR_ci95_low": 1.3610181241394015,
+        "HR_ci95_high": 4.274687081626303,
+        "p": 0.0025639800678191422,
+        "coef": 0.8804719713956375
+      }
+    },
+    "focus": "high",
+    "HR": 2.4120378506810303,
+    "HR_ci95_low": 1.3610181241394015,
+    "HR_ci95_high": 4.274687081626303,
+    "p": 0.0025639800678191422,
+    "concordance": 0.6141427921782628
+  },
+  "univariate_cox_continuous": {
+    "model": "GSE50081 adenocarcinoma subgroup OS, 6-gene signature (secondary): univariate Cox, continuous score",
+    "n": 128,
+    "n_events": 52,
+    "covariates": [
+      "signature_score"
+    ],
+    "converged": true,
+    "coefficients": {
+      "signature_score": {
+        "HR": 1.4675199794067992,
+        "HR_ci95_low": 1.0865784087910608,
+        "HR_ci95_high": 1.9820151703127142,
+        "p": 0.012368042721076456,
+        "coef": 0.38357388721469354
+      }
+    },
+    "focus": "signature_score",
+    "HR": 1.4675199794067992,
+    "HR_ci95_low": 1.0865784087910608,
+    "HR_ci95_high": 1.9820151703127142,
+    "p": 0.012368042721076456,
+    "concordance": 0.6348340154615735
+  },
+  "HR_binary": 2.4120378506810303,
+  "HR_binary_ci95_low": 1.3610181241394015,
+  "HR_binary_ci95_high": 4.274687081626303,
+  "cox_binary_p": 0.0025639800678191422,
+  "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+  "passed_prespecified": true
+}

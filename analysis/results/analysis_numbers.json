@@ -1,0 +1,649 @@
+{
+  "deg": {
+    "expression_source": "UCSC Xena TCGA Hub HiSeqV2 (IlluminaHiSeq pancan normalized)",
+    "expression_url": "https://tcga.xenahubs.net/download/TCGA.LUAD.sampleMap/HiSeqV2.gz",
+    "n_genes_in_matrix": 20530,
+    "n_samples_in_matrix": 576,
+    "n_tumor_01": 515,
+    "n_normal_11": 59,
+    "test": "Welch two-sample t-test (two-sided)",
+    "multiple_testing": "Benjamini-Hochberg FDR",
+    "deg_thresholds": {
+      "abs_log2FC": 1.0,
+      "FDR": 0.05
+    },
+    "n_genes_tested": 20197,
+    "n_DEG": 4426,
+    "n_up": 1814,
+    "n_down": 2612
+  },
+  "edc": {
+    "source_file": "CTD_chem_gene_ixns.tsv.gz",
+    "source_url": "https://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz",
+    "ctd_report_created": "Thu Oct 29 12:43:06 EDT 2026",
+    "organism_filter": "Homo sapiens (OrganismID=9606)",
+    "n_ixn_rows_scanned_noncomment": 3190383,
+    "n_human_ixns_selected_EDCs": 59331,
+    "n_unique_genes": 16385,
+    "genes_per_EDC": {
+      "BPA": 11660,
+      "BPS": 5245,
+      "BPF": 3772,
+      "DEHP": 2427,
+      "DBP": 185,
+      "DINP": 86,
+      "PCB-153": 316,
+      "TCDD": 4329,
+      "DDT": 273,
+      "DDE": 2303,
+      "chlorpyrifos": 199,
+      "BDE-47": 1766,
+      "PFOS": 3808
+    },
+    "chemical_map": {
+      "BPA": {
+        "ChemicalID": "C006780",
+        "ChemicalName": "bisphenol A",
+        "CAS": "80-05-7"
+      },
+      "BPS": {
+        "ChemicalID": "C543008",
+        "ChemicalName": "bisphenol S",
+        "CAS": ""
+      },
+      "BPF": {
+        "ChemicalID": "C000611646",
+        "ChemicalName": "bisphenol F",
+        "CAS": ""
+      },
+      "DEHP": {
+        "ChemicalID": "D004051",
+        "ChemicalName": "Diethylhexyl Phthalate",
+        "CAS": "117-81-7"
+      },
+      "DBP": {
+        "ChemicalID": "D003993",
+        "ChemicalName": "Dibutyl Phthalate",
+        "CAS": "84-74-2"
+      },
+      "DINP": {
+        "ChemicalID": "C012125",
+        "ChemicalName": "diisononyl phthalate",
+        "CAS": "28553-12-0"
+      },
+      "PCB-153": {
+        "ChemicalID": "C014024",
+        "ChemicalName": "2,4,5,2',4',5'-hexachlorobiphenyl",
+        "CAS": "35065-27-1"
+      },
+      "TCDD": {
+        "ChemicalID": "D013749",
+        "ChemicalName": "Tetrachlorodibenzodioxin",
+        "CAS": "1746-01-6"
+      },
+      "DDT": {
+        "ChemicalID": "D003634",
+        "ChemicalName": "DDT",
+        "CAS": "50-29-3"
+      },
+      "DDE": {
+        "ChemicalID": "D003633",
+        "ChemicalName": "Dichlorodiphenyl Dichloroethylene",
+        "CAS": "72-55-9"
+      },
+      "chlorpyrifos": {
+        "ChemicalID": "D004390",
+        "ChemicalName": "Chlorpyrifos",
+        "CAS": "2921-88-2"
+      },
+      "BDE-47": {
+        "ChemicalID": "C511295",
+        "ChemicalName": "2,2',4,4'-tetrabromodiphenyl ether",
+        "CAS": ""
+      },
+      "PFOS": {
+        "ChemicalID": "C076994",
+        "ChemicalName": "perfluorooctane sulfonic acid",
+        "CAS": "1763-23-1"
+      }
+    }
+  },
+  "ov3": {
+    "edc_definition": "genes with CTD curated human InteractionActions containing 'expression' to >= 3 of the 13 EDCs",
+    "n_edc_core": 4477,
+    "n_edc_core_in_bg": 4034,
+    "n_DEG": 4426,
+    "n_overlap": 1076,
+    "n_overlap_up": 505,
+    "n_overlap_down": 571,
+    "hypergeometric": {
+      "N": 20197,
+      "K": 4034,
+      "n": 4426,
+      "k": 1076,
+      "pval": 5.848194261268964e-16
+    },
+    "fisher_exact_greater": {
+      "odds_ratio": 1.3912978716962854,
+      "pval": 5.848194261268964e-16
+    },
+    "sensitivity_broad_ge3_any_ixn": {
+      "n_edc_broad": 5469,
+      "n_overlap_broad": 1310
+    },
+    "MR_status": "Performed separately in 06_mr_eqtl_lung.py (Python IVW/Wald; eQTLGen blood cis-eQTL \u2192 FinnGen R9 lung cancer). See analysis/results/mr_summary.json and top-level mr block in this file."
+  },
+  "ov5": {
+    "definition": "CTD human expression interactions to >=5 of 13 EDCs \u2229 LUAD DEG",
+    "n_edc_strict": 847,
+    "n_edc_strict_in_bg": 798,
+    "n_DEG": 4426,
+    "n_overlap_strict": 271,
+    "n_up": 137,
+    "n_down": 134,
+    "hypergeometric_pval": 9.849767398012998e-16,
+    "fisher_OR": 1.8866293553638993,
+    "fisher_pval": 9.849767398012998e-16
+  },
+  "prov": {
+    "software": {
+      "python": "3.13.5",
+      "pandas": "2.3.3",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "statsmodels": "0.15.0",
+      "gseapy": "1.3.2",
+      "lifelines": "0.30.3",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2"
+    },
+    "data_accessions_urls": {
+      "CTD_chem_gene_ixns": "https://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz",
+      "CTD_report_created": "Thu Oct 29 12:43:06 EDT 2026",
+      "TCGA_LUAD_HiSeqV2": "https://tcga.xenahubs.net/download/TCGA.LUAD.sampleMap/HiSeqV2.gz",
+      "TCGA_LUAD_survival": "https://tcga.xenahubs.net/download/survival/LUAD_survival.txt",
+      "TCGA_LUAD_clinicalMatrix": "https://tcga.xenahubs.net/download/TCGA.LUAD.sampleMap/LUAD_clinicalMatrix",
+      "cohort": "TCGA-LUAD"
+    },
+    "overlap_stats": {
+      "edc_definition": "genes with CTD curated human InteractionActions containing 'expression' to >= 3 of the 13 EDCs",
+      "n_edc_core": 4477,
+      "n_edc_core_in_bg": 4034,
+      "n_DEG": 4426,
+      "n_overlap": 1076,
+      "n_overlap_up": 505,
+      "n_overlap_down": 571,
+      "hypergeometric": {
+        "N": 20197,
+        "K": 4034,
+        "n": 4426,
+        "k": 1076,
+        "pval": 5.848194261268964e-16
+      },
+      "fisher_exact_greater": {
+        "odds_ratio": 1.3912978716962854,
+        "pval": 5.848194261268964e-16
+      },
+      "sensitivity_broad_ge3_any_ixn": {
+        "n_edc_broad": 5469,
+        "n_overlap_broad": 1310
+      },
+      "MR_status": "Performed separately in 06_mr_eqtl_lung.py (Python IVW/Wald; eQTLGen blood cis-eQTL \u2192 FinnGen R9 lung cancer). See analysis/results/mr_summary.json and top-level mr block in this file."
+    },
+    "survival_n_patients_used": 502,
+    "n_survival_genes_tested": 40,
+    "n_enrichment_sig_terms": 0
+  },
+  "surv_n": 502,
+  "surv_tested": 40,
+  "surv_fdr05": 6,
+  "surv_top": [
+    {
+      "GeneSymbol": "CCNA2",
+      "logrank_p": 3.3225298904081216e-05,
+      "logrank_FDR": 0.0013290119561632,
+      "cox_HR_per_unit_log2expr": 1.2812249848513706,
+      "cox_p": 2.060511085568032e-05,
+      "cox_FDR": 0.0002134530108031,
+      "direction_DEG": "up",
+      "log2FC": 2.672947855849926,
+      "n_EDCs": 9,
+      "logrank_p_str": "3.32e-05",
+      "logrank_FDR_str": "0.001329",
+      "cox_p_str": "2.06e-05",
+      "cox_FDR_str": "2.13e-04",
+      "log2FC_str": "2.673",
+      "cox_HR_per_unit_log2expr_str": "1.281"
+    },
+    {
+      "GeneSymbol": "CDK1",
+      "logrank_p": 8.037634116956697e-05,
+      "logrank_FDR": 0.0016075268233913,
+      "cox_HR_per_unit_log2expr": 1.243265559300458,
+      "cox_p": 0.0002027435432411,
+      "cox_FDR": 0.0013516236216075,
+      "direction_DEG": "up",
+      "log2FC": 2.175108030278092,
+      "n_EDCs": 7,
+      "logrank_p_str": "8.04e-05",
+      "logrank_FDR_str": "0.001608",
+      "cox_p_str": "2.03e-04",
+      "cox_FDR_str": "0.001352",
+      "log2FC_str": "2.175",
+      "cox_HR_per_unit_log2expr_str": "1.243"
+    },
+    {
+      "GeneSymbol": "SLC2A1",
+      "logrank_p": 0.0001217851593193,
+      "logrank_FDR": 0.0016238021242582,
+      "cox_HR_per_unit_log2expr": 1.2462908876901753,
+      "cox_p": 2.5371555034452245e-05,
+      "cox_FDR": 0.0002134530108031,
+      "direction_DEG": "up",
+      "log2FC": 3.0063696758269,
+      "n_EDCs": 8,
+      "logrank_p_str": "1.22e-04",
+      "logrank_FDR_str": "0.001624",
+      "cox_p_str": "2.54e-05",
+      "cox_FDR_str": "2.13e-04",
+      "log2FC_str": "3.006",
+      "cox_HR_per_unit_log2expr_str": "1.246"
+    },
+    {
+      "GeneSymbol": "DLGAP5",
+      "logrank_p": 0.0002089934313773,
+      "logrank_FDR": 0.0020899343137731,
+      "cox_HR_per_unit_log2expr": 1.2697132070189532,
+      "cox_p": 8.135614730283368e-06,
+      "cox_FDR": 0.0001627122946056,
+      "direction_DEG": "up",
+      "log2FC": 3.844082079973669,
+      "n_EDCs": 7,
+      "logrank_p_str": "2.09e-04",
+      "logrank_FDR_str": "0.00209",
+      "cox_p_str": "8.14e-06",
+      "cox_FDR_str": "1.63e-04",
+      "log2FC_str": "3.844",
+      "cox_HR_per_unit_log2expr_str": "1.27"
+    },
+    {
+      "GeneSymbol": "RRM2",
+      "logrank_p": 0.0004645494039193,
+      "logrank_FDR": 0.0037163952313547,
+      "cox_HR_per_unit_log2expr": 1.2786106830146493,
+      "cox_p": 2.6681626350389283e-05,
+      "cox_FDR": 0.0002134530108031,
+      "direction_DEG": "up",
+      "log2FC": 3.072240608853071,
+      "n_EDCs": 7,
+      "logrank_p_str": "4.65e-04",
+      "logrank_FDR_str": "0.003716",
+      "cox_p_str": "2.67e-05",
+      "cox_FDR_str": "2.13e-04",
+      "log2FC_str": "3.072",
+      "cox_HR_per_unit_log2expr_str": "1.279"
+    },
+    {
+      "GeneSymbol": "LDHA",
+      "logrank_p": 0.0013325748958803,
+      "logrank_FDR": 0.0088838326392023,
+      "cox_HR_per_unit_log2expr": 1.669715296556974,
+      "cox_p": 9.14261955878775e-07,
+      "cox_FDR": 3.6570478235151e-05,
+      "direction_DEG": "up",
+      "log2FC": 1.2697073292743042,
+      "n_EDCs": 9,
+      "logrank_p_str": "0.001333",
+      "logrank_FDR_str": "0.008884",
+      "cox_p_str": "9.14e-07",
+      "cox_FDR_str": "3.66e-05",
+      "log2FC_str": "1.27",
+      "cox_HR_per_unit_log2expr_str": "1.67"
+    }
+  ],
+  "hubs": [
+    {
+      "GeneSymbol": "FABP4",
+      "log2FC": -6.163063623498435,
+      "FDR": 1.2470482849086928e-71,
+      "direction": "down",
+      "n_EDCs": 11,
+      "FDR_str": "1.25e-71",
+      "log2FC_str": "-6.16e+00"
+    },
+    {
+      "GeneSymbol": "PGR",
+      "log2FC": -2.275714981076187,
+      "FDR": 1.8452634878820646e-41,
+      "direction": "down",
+      "n_EDCs": 11,
+      "FDR_str": "1.85e-41",
+      "log2FC_str": "-2.28e+00"
+    },
+    {
+      "GeneSymbol": "PPARG",
+      "log2FC": -2.077869639624822,
+      "FDR": 7.775120195177756e-40,
+      "direction": "down",
+      "n_EDCs": 11,
+      "FDR_str": "7.78e-40",
+      "log2FC_str": "-2.08e+00"
+    },
+    {
+      "GeneSymbol": "CYP1A1",
+      "log2FC": -2.277448056606876,
+      "FDR": 1.3525412995025323e-06,
+      "direction": "down",
+      "n_EDCs": 11,
+      "FDR_str": "1.35e-06",
+      "log2FC_str": "-2.28e+00"
+    },
+    {
+      "GeneSymbol": "VIM",
+      "log2FC": -1.381614635510953,
+      "FDR": 1.7229806320264897e-56,
+      "direction": "down",
+      "n_EDCs": 10,
+      "FDR_str": "1.72e-56",
+      "log2FC_str": "-1.38e+00"
+    },
+    {
+      "GeneSymbol": "PTGS2",
+      "log2FC": -1.1361909461905435,
+      "FDR": 1.6561240031938448e-08,
+      "direction": "down",
+      "n_EDCs": 10,
+      "FDR_str": "1.66e-08",
+      "log2FC_str": "-1.14e+00"
+    },
+    {
+      "GeneSymbol": "CCNA2",
+      "log2FC": 2.672947855849926,
+      "FDR": 1.3648863713932096e-39,
+      "direction": "up",
+      "n_EDCs": 9,
+      "FDR_str": "1.36e-39",
+      "log2FC_str": "2.673"
+    },
+    {
+      "GeneSymbol": "LDHA",
+      "log2FC": 1.2697073292743042,
+      "FDR": 8.665620355973314e-39,
+      "direction": "up",
+      "n_EDCs": 9,
+      "FDR_str": "8.67e-39",
+      "log2FC_str": "1.27"
+    },
+    {
+      "GeneSymbol": "SLC7A11",
+      "log2FC": 2.2822403883495124,
+      "FDR": 2.55302680569067e-24,
+      "direction": "up",
+      "n_EDCs": 9,
+      "FDR_str": "2.55e-24",
+      "log2FC_str": "2.282"
+    },
+    {
+      "GeneSymbol": "IL1B",
+      "log2FC": -1.4545480072404162,
+      "FDR": 3.819494510850486e-17,
+      "direction": "down",
+      "n_EDCs": 9,
+      "FDR_str": "3.82e-17",
+      "log2FC_str": "-1.45e+00"
+    },
+    {
+      "GeneSymbol": "CYP11A1",
+      "log2FC": -1.2372480138226107,
+      "FDR": 1.9354588170710347e-15,
+      "direction": "down",
+      "n_EDCs": 9,
+      "FDR_str": "1.94e-15",
+      "log2FC_str": "-1.24e+00"
+    },
+    {
+      "GeneSymbol": "IL6",
+      "log2FC": -2.4608179595195088,
+      "FDR": 5.280420154080984e-12,
+      "direction": "down",
+      "n_EDCs": 9,
+      "FDR_str": "5.28e-12",
+      "log2FC_str": "-2.46e+00"
+    }
+  ],
+  "enr_ge5_nsig": 687,
+  "enr_ge5_top": [
+    {
+      "Term": "Cell Cycle, Mitotic R-HSA-69278",
+      "Adjusted P-value": 2.981481412487368e-11,
+      "Library": "Reactome_2022",
+      "Overlap": "34/523",
+      "padj_str": "2.98e-11"
+    },
+    {
+      "Term": "IL-17 signaling pathway",
+      "Adjusted P-value": 5.890733876089745e-10,
+      "Library": "KEGG_2021_Human",
+      "Overlap": "15/94",
+      "padj_str": "5.89e-10"
+    },
+    {
+      "Term": "Cell Cycle R-HSA-1640170",
+      "Adjusted P-value": 1.719099663413362e-09,
+      "Library": "Reactome_2022",
+      "Overlap": "35/654",
+      "padj_str": "1.72e-09"
+    },
+    {
+      "Term": "Positive Regulation Of Multicellular Organismal Process (GO:0051240)",
+      "Adjusted P-value": 7.981201264115077e-09,
+      "Library": "GO_Biological_Process_2023",
+      "Overlap": "27/387",
+      "padj_str": "7.98e-09"
+    },
+    {
+      "Term": "Metabolism R-HSA-1430728",
+      "Adjusted P-value": 3.3370508681143963e-08,
+      "Library": "Reactome_2022",
+      "Overlap": "64/2049",
+      "padj_str": "3.34e-08"
+    },
+    {
+      "Term": "HIF-1 signaling pathway",
+      "Adjusted P-value": 3.646977485565235e-07,
+      "Library": "KEGG_2021_Human",
+      "Overlap": "13/109",
+      "padj_str": "3.65e-07"
+    },
+    {
+      "Term": "Signal Transduction R-HSA-162582",
+      "Adjusted P-value": 4.498584333422231e-07,
+      "Library": "Reactome_2022",
+      "Overlap": "69/2465",
+      "padj_str": "4.50e-07"
+    },
+    {
+      "Term": "Lipid and atherosclerosis",
+      "Adjusted P-value": 5.394310989020583e-07,
+      "Library": "KEGG_2021_Human",
+      "Overlap": "17/215",
+      "padj_str": "5.39e-07"
+    }
+  ],
+  "enr_ge3_nsig": 832,
+  "by_edc": [
+    {
+      "EDC": "BPA",
+      "n_overlap_genes": 955
+    },
+    {
+      "EDC": "BPS",
+      "n_overlap_genes": 453
+    },
+    {
+      "EDC": "BPF",
+      "n_overlap_genes": 352
+    },
+    {
+      "EDC": "DEHP",
+      "n_overlap_genes": 379
+    },
+    {
+      "EDC": "DBP",
+      "n_overlap_genes": 65
+    },
+    {
+      "EDC": "DINP",
+      "n_overlap_genes": 27
+    },
+    {
+      "EDC": "PCB-153",
+      "n_overlap_genes": 75
+    },
+    {
+      "EDC": "TCDD",
+      "n_overlap_genes": 711
+    },
+    {
+      "EDC": "DDT",
+      "n_overlap_genes": 63
+    },
+    {
+      "EDC": "DDE",
+      "n_overlap_genes": 387
+    },
+    {
+      "EDC": "chlorpyrifos",
+      "n_overlap_genes": 46
+    },
+    {
+      "EDC": "BDE-47",
+      "n_overlap_genes": 255
+    },
+    {
+      "EDC": "PFOS",
+      "n_overlap_genes": 531
+    }
+  ],
+  "mr": {
+    "status": "completed_python_ivw",
+    "exposure": "eQTLGen whole-blood cis-eQTL (IV p<5e-8, F>=10, 10kb distance clump)",
+    "outcome": "FinnGen R9 C3_LUNG_NONSMALL_EXALLC",
+    "n_genes_tested": 6,
+    "n_genes_with_IV": 4,
+    "n_genes_FDR05": 1,
+    "genes": [
+      {
+        "gene": "CCNA2",
+        "status": "ok",
+        "n_iv": 16,
+        "method": "IVW",
+        "OR": 0.515,
+        "OR_LCI95": 0.452,
+        "OR_UCI95": 0.586,
+        "pval": 1.610762889554369e-23,
+        "FDR": 6.443051558217476e-23,
+        "mean_F": 92.1,
+        "Q_pval": 0.9951777747851341,
+        "egger_intercept_p": 0.1509607162656336,
+        "reason": "",
+        "OR_95CI_str": "0.515 (0.452-0.586)",
+        "pval_str": "1.61e-23",
+        "FDR_str": "6.44e-23"
+      },
+      {
+        "gene": "CDK1",
+        "status": "failed",
+        "n_iv": 0,
+        "method": "NA",
+        "OR": null,
+        "OR_LCI95": null,
+        "OR_UCI95": null,
+        "pval": null,
+        "FDR": null,
+        "mean_F": null,
+        "Q_pval": null,
+        "egger_intercept_p": null,
+        "reason": "No genome-wide significant cis-eQTL IV (p<5e-08) with F>=10 after 10kb distance clumping in eQTLGen whole blood",
+        "OR_95CI_str": "NA",
+        "pval_str": "NA",
+        "FDR_str": "NA"
+      },
+      {
+        "gene": "SLC2A1",
+        "status": "ok",
+        "n_iv": 7,
+        "method": "IVW",
+        "OR": 0.918,
+        "OR_LCI95": 0.744,
+        "OR_UCI95": 1.133,
+        "pval": 0.4236172784170642,
+        "FDR": 0.5706496252723819,
+        "mean_F": 82.8,
+        "Q_pval": 0.8616616059241973,
+        "egger_intercept_p": 0.3774776363440444,
+        "reason": "",
+        "OR_95CI_str": "0.918 (0.744-1.133)",
+        "pval_str": "0.424",
+        "FDR_str": "0.571"
+      },
+      {
+        "gene": "DLGAP5",
+        "status": "ok",
+        "n_iv": 22,
+        "method": "IVW",
+        "OR": 1.04,
+        "OR_LCI95": 0.913,
+        "OR_UCI95": 1.184,
+        "pval": 0.5544788029653618,
+        "FDR": 0.5706496252723819,
+        "mean_F": 52.0,
+        "Q_pval": 0.9999999999999971,
+        "egger_intercept_p": 0.06898682749292419,
+        "reason": "",
+        "OR_95CI_str": "1.040 (0.913-1.184)",
+        "pval_str": "0.554",
+        "FDR_str": "0.571"
+      },
+      {
+        "gene": "RRM2",
+        "status": "failed",
+        "n_iv": 0,
+        "method": "NA",
+        "OR": null,
+        "OR_LCI95": null,
+        "OR_UCI95": null,
+        "pval": null,
+        "FDR": null,
+        "mean_F": null,
+        "Q_pval": null,
+        "egger_intercept_p": null,
+        "reason": "No genome-wide significant cis-eQTL IV (p<5e-08) with F>=10 after 10kb distance clumping in eQTLGen whole blood",
+        "OR_95CI_str": "NA",
+        "pval_str": "NA",
+        "FDR_str": "NA"
+      },
+      {
+        "gene": "LDHA",
+        "status": "ok",
+        "n_iv": 18,
+        "method": "IVW",
+        "OR": 1.028,
+        "OR_LCI95": 0.935,
+        "OR_UCI95": 1.129,
+        "pval": 0.5706496252723819,
+        "FDR": 0.5706496252723819,
+        "mean_F": 146.5,
+        "Q_pval": 0.5095621413052573,
+        "egger_intercept_p": 0.0002641489039847359,
+        "reason": "",
+        "OR_95CI_str": "1.028 (0.935-1.129)",
+        "pval_str": "0.571",
+        "FDR_str": "0.571"
+      }
+    ],
+    "gtex_lung_note": "GTEx Lung cis-eQTL p<5e-8 available only for LDHA among the six OS genes; used as sensitivity for LDHA",
+    "pipeline": "Python IVW/Wald (statsmodels/scipy); not TwoSampleMR R package",
+    "opengwas": "Not used (JWT required); FinnGen public sumstats substituted for ieu-a-966"
+  }
+}

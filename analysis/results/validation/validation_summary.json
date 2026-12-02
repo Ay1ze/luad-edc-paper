@@ -1,0 +1,1454 @@
+{
+  "started": "2026-11-12T19:51:08+08:00",
+  "timezone": "Asia/Shanghai",
+  "gene_sets": {
+    "n_core_ge3": 4477,
+    "n_strict_ge5": 847,
+    "core_source": "/workspace/luad-edc-paper/analysis/results/edc_core_genes_ge3_expression.tsv",
+    "strict_source": "Rebuilt from edc_human_interactions.tsv; InteractionActions contains 'expression'; >=5 panel EDCs",
+    "strict_path": "/workspace/luad-edc-paper/analysis/results/validation/edc_core_genes_ge5_expression.tsv",
+    "rebuild_matches_locked_ge3": true,
+    "n_ixn_rows": 59331,
+    "n_expression_ixn_rows": 46492
+  },
+  "os_genes": [
+    "CCNA2",
+    "CDK1",
+    "SLC2A1",
+    "DLGAP5",
+    "RRM2",
+    "LDHA"
+  ],
+  "methods_locked": {
+    "timezone": "Asia/Shanghai",
+    "started": "2026-11-12T19:51:08+08:00",
+    "os_genes": [
+      "CCNA2",
+      "CDK1",
+      "SLC2A1",
+      "DLGAP5",
+      "RRM2",
+      "LDHA"
+    ],
+    "edc_thresholds": {
+      "primary": 3,
+      "strict_sensitivity": 5
+    },
+    "deg": {
+      "test": "Welch two-sample t-test, two-sided",
+      "abs_log2FC": 1.0,
+      "fdr": "Benjamini-Hochberg",
+      "fdr_cutoff": 0.05,
+      "log2FC_definition": "mean(tumor)-mean(normal) on the log2 intensity scale"
+    },
+    "probe_collapse": "Among official GPL probes with a single Gene symbol (drop blank, '///' multi-gene, AFFX), keep the probe with the highest mean expression in that series' analysis samples.",
+    "signature": "Per-gene z-score (population SD) within analysis samples, then mean; high = score >= median.",
+    "enrichment_success": "Locked >=3-EDC set in GSE31210: OR>1 and Fisher greater p<0.05 (hypergeometric also reported).",
+    "os_success": "GSE68465 6-gene signature, median split: HR>1 and (log-rank p<0.05 or univariate Cox p<0.05).",
+    "already_log2": {
+      "GSE31210": false,
+      "GSE68465": false,
+      "GSE30219": true,
+      "GSE50081": true
+    },
+    "platforms": {
+      "GSE31210": "GPL570",
+      "GSE68465": "GPL96",
+      "GSE30219": "GPL570",
+      "GSE50081": "GPL570"
+    },
+    "gpl_annot": "Official NCBI GEO GPL*.annot.gz, Annotation_date = Aug 09 2016",
+    "excluded": [
+      "Do not use KM-plotter",
+      "Do not treat GSE68465 Stratagene Normal as biological normal",
+      "Do not mix GTEx and TCGA",
+      "Do not change genes, EDC thresholds, primary cohorts, or DEG cutoffs after seeing results"
+    ]
+  },
+  "data_checksums": [
+    "7d7f2a0056397cde7262a54f83f9f8fe  GSE30219_series_matrix.txt.gz",
+    "1a7ea5ccf96f5a78e24a2f2cdf43bc6a  GSE31210_series_matrix.txt.gz",
+    "9dee944f1cc4254180e284a603c02897  GSE50081_series_matrix.txt.gz",
+    "be87aa01b1c60c7e1d474f27a0555dd8  GSE68465_series_matrix.txt.gz",
+    "be9fdbdb62e45257f2d3177a32f9a518  GPL570.annot.gz",
+    "a3c03c05e7b77d2305b84ba5e46181ec  GPL96.annot.gz"
+  ],
+  "finished": "2026-11-12T19:51:24+08:00",
+  "runtime_seconds": 15.424994,
+  "intensity_scale": {
+    "GSE31210": {
+      "path": "/workspace/luad-edc-paper/analysis/data/geo/GSE31210_series_matrix.txt.gz",
+      "md5": "1a7ea5ccf96f5a78e24a2f2cdf43bc6a",
+      "series_title": "Gene expression data for pathological stage I-II lung adenocarcinomas",
+      "platform": "GPL570",
+      "data_processing": "The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.\"\t\"The data were normalized by the MAS5 algorhythm.",
+      "n_probes": 54675,
+      "n_samples": 246,
+      "intensity_min": 0.05563922,
+      "intensity_max": 53813.79,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0,
+      "accession": "GSE31210",
+      "already_log2_prespecified": false,
+      "raw_min": 0.05563922,
+      "raw_max": 53813.79,
+      "transform": "log2(intensity); no non-positive values expected",
+      "floor_applied": null,
+      "log2_min": -4.167753994733171,
+      "log2_max": 15.715688296110892
+    },
+    "GSE68465": {
+      "path": "/workspace/luad-edc-paper/analysis/data/geo/GSE68465_series_matrix.txt.gz",
+      "md5": "be87aa01b1c60c7e1d474f27a0555dd8",
+      "series_title": "caArray_jacob-00182: Gene expression-based survival prediction in lung adenocarcinoma: a multi-site, blinded validation study",
+      "platform": "GPL96",
+      "data_processing": "See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details\"\t\"See mage-tab files linked to series entry for additional details",
+      "n_probes": 22283,
+      "n_samples": 462,
+      "intensity_min": 0.0567952,
+      "intensity_max": 130623.0,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0,
+      "accession": "GSE68465",
+      "already_log2_prespecified": false,
+      "raw_min": 0.0567952,
+      "raw_max": 130623.0,
+      "transform": "log2(intensity); no non-positive values expected",
+      "floor_applied": null,
+      "log2_min": -4.138087183087297,
+      "log2_max": 16.995049422350554
+    },
+    "GSE30219": {
+      "path": "/workspace/luad-edc-paper/analysis/data/geo/GSE30219_series_matrix.txt.gz",
+      "md5": "7d7f2a0056397cde7262a54f83f9f8fe",
+      "series_title": "Off-context\"\" gene expression in lung cancer identifies a group of metastatic-prone tumors",
+      "platform": "GPL570",
+      "data_processing": "The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilent)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)\"\t\"The data was normalized by Robust Multi-Array average (RMA) algorithm (Genespring software; Agilente)",
+      "n_probes": 54675,
+      "n_samples": 307,
+      "intensity_min": 2.193401,
+      "intensity_max": 14.611364,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0,
+      "accession": "GSE30219",
+      "already_log2_prespecified": true,
+      "raw_min": 2.193401,
+      "raw_max": 14.611364,
+      "transform": "none (already log2)"
+    },
+    "GSE50081": {
+      "path": "/workspace/luad-edc-paper/analysis/data/geo/GSE50081_series_matrix.txt.gz",
+      "md5": "9dee944f1cc4254180e284a603c02897",
+      "series_title": "Validation of a histology-independent prognostic gene signature for early stage, non-small cell lung cancer including stage IA patients",
+      "platform": "GPL570",
+      "data_processing": "Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis\"\t\"Microarray data for 181 samples was preprocessed using RMA implemented in R/Bioconductor ‘affy’ package (ref: PMID:12538238). Normalized data values were transformed in log2 space and used in subsequent analysis",
+      "n_probes": 54675,
+      "n_samples": 181,
+      "intensity_min": 1.753895256,
+      "intensity_max": 14.67437719,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0,
+      "accession": "GSE50081",
+      "already_log2_prespecified": true,
+      "raw_min": 1.753895256,
+      "raw_max": 14.67437719,
+      "transform": "none (already log2)"
+    }
+  },
+  "cohort_counts": {
+    "GSE31210": {
+      "n_tumor": 226,
+      "n_normal": 20,
+      "n_os_events_all226": 35,
+      "n_os_alive_all226": 191,
+      "n_rfs_events_all226": 64,
+      "n_geo_prognosis_set": 204,
+      "n_os_events_prognosis204": 30,
+      "discrepancies_vs_plan": [],
+      "series": "GSE31210",
+      "n_analysis_samples_for_collapse": 246,
+      "n_probes_in_matrix": 54675,
+      "n_probes_kept_after_filter": 42894,
+      "n_genes_after_collapse": 20848,
+      "n_dropped_blank": 9505,
+      "n_dropped_multigene": 2214,
+      "n_dropped_affx": 62,
+      "signature": {
+        "genes_requested": [
+          "CCNA2",
+          "CDK1",
+          "SLC2A1",
+          "DLGAP5",
+          "RRM2",
+          "LDHA"
+        ],
+        "genes_present": [
+          "CCNA2",
+          "CDK1",
+          "SLC2A1",
+          "DLGAP5",
+          "RRM2",
+          "LDHA"
+        ],
+        "genes_missing": [],
+        "complete_6gene": true,
+        "n_samples": 226,
+        "n_high": 113,
+        "n_low": 113,
+        "median_score": -0.08719458485754492
+      },
+      "n_genes_tested_DEG": 20848,
+      "n_DEG": 1975
+    },
+    "GSE68465": {
+      "n_luad": 443,
+      "n_stratagene_normal_excluded_from_all_analyses": 19,
+      "n_os_analysis": 442,
+      "n_dead_among_luad": 236,
+      "n_alive_among_luad": 207,
+      "n_dead_in_os_analysis": 236,
+      "n_alive_in_os_analysis": 206,
+      "n_missing_os_time": 1,
+      "stage_group_counts": {
+        "I": 276,
+        "II": 95,
+        "III": 68,
+        "<NA>": 3
+      },
+      "smoking_counts": {
+        "Former": 268,
+        "Unknown": 93,
+        "Never": 49,
+        "Current": 32
+      },
+      "discrepancies_vs_plan": [
+        "Excluded 1 LUAD sample(s) without usable OS time from survival analysis: ['GSM1672389']. Survival n=442 (plan quoted 443 LUAD / 236 dead / 207 alive before applying the time filter)."
+      ],
+      "series": "GSE68465",
+      "n_analysis_samples_for_collapse": 443,
+      "n_probes_in_matrix": 22283,
+      "n_probes_kept_after_filter": 19923,
+      "n_genes_after_collapse": 12502,
+      "n_dropped_blank": 1069,
+      "n_dropped_multigene": 1223,
+      "n_dropped_affx": 68,
+      "signature": {
+        "genes_requested": [
+          "CCNA2",
+          "CDK1",
+          "SLC2A1",
+          "DLGAP5",
+          "RRM2",
+          "LDHA"
+        ],
+        "genes_present": [
+          "CCNA2",
+          "CDK1",
+          "SLC2A1",
+          "DLGAP5",
+          "RRM2",
+          "LDHA"
+        ],
+        "genes_missing": [],
+        "complete_6gene": true,
+        "n_samples": 442,
+        "n_high": 221,
+        "n_low": 221,
+        "median_score": 0.01781707273217977
+      },
+      "n_single_gene_FDR05_and_HR_gt1": 5
+    },
+    "GSE30219": {
+      "n_ADC": 85,
+      "n_NTL": 14,
+      "n_other_excluded": 208,
+      "histology_counts": {
+        "ADC": 85,
+        "SQC": 61,
+        "LCNE": 56,
+        "BAS": 39,
+        "CARCI": 24,
+        "SCC": 21,
+        "NTL": 14,
+        "Other": 4,
+        "LCC": 3
+      },
+      "ADC_DEAD": 45,
+      "discrepancies_vs_plan": [],
+      "series": "GSE30219",
+      "n_analysis_samples_for_collapse": 99,
+      "n_probes_in_matrix": 54675,
+      "n_probes_kept_after_filter": 42894,
+      "n_genes_after_collapse": 20848,
+      "n_dropped_blank": 9505,
+      "n_dropped_multigene": 2214,
+      "n_dropped_affx": 62,
+      "n_genes_tested_DEG": 20848,
+      "n_DEG": 1420
+    },
+    "GSE50081": {
+      "n_adenocarcinoma": 127,
+      "n_nsclc_favor_adenocarcinoma": 1,
+      "n_adeno_subgroup": 128,
+      "n_os_analysis": 128,
+      "n_dead": 52,
+      "n_alive": 76,
+      "n_dead_adenocarcinoma_only": 51,
+      "n_alive_adenocarcinoma_only": 76,
+      "time_unit": "GEO 'survival time' treated as years (series text refers to three-year OS); converted to months as years*12",
+      "discrepancies_vs_plan": [],
+      "series": "GSE50081",
+      "n_analysis_samples_for_collapse": 128,
+      "n_probes_in_matrix": 54675,
+      "n_probes_kept_after_filter": 42894,
+      "n_genes_after_collapse": 20848,
+      "n_dropped_blank": 9505,
+      "n_dropped_multigene": 2214,
+      "n_dropped_affx": 62,
+      "signature": {
+        "genes_requested": [
+          "CCNA2",
+          "CDK1",
+          "SLC2A1",
+          "DLGAP5",
+          "RRM2",
+          "LDHA"
+        ],
+        "genes_present": [
+          "CCNA2",
+          "CDK1",
+          "SLC2A1",
+          "DLGAP5",
+          "RRM2",
+          "LDHA"
+        ],
+        "genes_missing": [],
+        "complete_6gene": true,
+        "n_samples": 128,
+        "n_high": 64,
+        "n_low": 64,
+        "median_score": -0.14872171231514503
+      }
+    }
+  },
+  "primary_enrichment_GSE31210_ge3": {
+    "cohort": "GSE31210",
+    "gene_set": "EDC_expression_ge3",
+    "N_background": 20848,
+    "K_set_in_background": 4108,
+    "n_DEG": 1975,
+    "k_overlap": 542,
+    "n_overlap_up": 277,
+    "n_overlap_down": 265,
+    "n_set_not_on_array": 369,
+    "contingency_a_set_and_DEG": 542,
+    "contingency_b_set_not_DEG": 3566,
+    "contingency_c_DEG_not_set": 1433,
+    "contingency_d_neither": 15307,
+    "odds_ratio": 1.6235356877135732,
+    "odds_ratio_ci95_low": 1.4612123420591987,
+    "odds_ratio_ci95_high": 1.8038912301856203,
+    "odds_ratio_ci_note": null,
+    "fisher_p_greater": 1.3191986398256325e-18,
+    "fisher_p_two_sided": 2.1800931718613828e-18,
+    "hypergeometric_p_upper": 1.3191986398256325e-18,
+    "success_criterion": "OR>1 and Fisher greater p<0.05",
+    "passed_prespecified": true,
+    "n_DEG_up": 852,
+    "n_DEG_down": 1123,
+    "tcga_direction_consistency": {
+      "n_external_overlap_DEG": 542,
+      "n_also_in_TCGA_matrix": 508,
+      "n_same_log2FC_sign": 504,
+      "n_opposite_log2FC_sign": 4,
+      "n_not_in_TCGA_matrix": 34,
+      "fraction_same_sign": 0.9921259842519685
+    }
+  },
+  "sensitivity_enrichment_GSE31210_ge5": {
+    "cohort": "GSE31210",
+    "gene_set": "EDC_expression_ge5",
+    "N_background": 20848,
+    "K_set_in_background": 794,
+    "n_DEG": 1975,
+    "k_overlap": 138,
+    "n_overlap_up": 75,
+    "n_overlap_down": 63,
+    "n_set_not_on_array": 53,
+    "contingency_a_set_and_DEG": 138,
+    "contingency_b_set_not_DEG": 656,
+    "contingency_c_DEG_not_set": 1837,
+    "contingency_d_neither": 18217,
+    "odds_ratio": 2.0861375917787486,
+    "odds_ratio_ci95_low": 1.7256295842073317,
+    "odds_ratio_ci95_high": 2.5219607334395207,
+    "odds_ratio_ci_note": null,
+    "fisher_p_greater": 1.071296978088184e-12,
+    "fisher_p_two_sided": 1.4921899170666647e-12,
+    "hypergeometric_p_upper": 1.071296978088184e-12,
+    "success_criterion": "OR>1 and Fisher greater p<0.05",
+    "passed_prespecified": true,
+    "n_DEG_up": 852,
+    "n_DEG_down": 1123,
+    "tcga_direction_consistency": {
+      "n_external_overlap_DEG": 138,
+      "n_also_in_TCGA_matrix": 134,
+      "n_same_log2FC_sign": 134,
+      "n_opposite_log2FC_sign": 0,
+      "n_not_in_TCGA_matrix": 4,
+      "fraction_same_sign": 1.0
+    }
+  },
+  "sensitivity_enrichment_GSE30219_ge3": {
+    "cohort": "GSE30219",
+    "gene_set": "EDC_expression_ge3",
+    "N_background": 20848,
+    "K_set_in_background": 4108,
+    "n_DEG": 1420,
+    "k_overlap": 505,
+    "n_overlap_up": 236,
+    "n_overlap_down": 269,
+    "n_set_not_on_array": 369,
+    "contingency_a_set_and_DEG": 505,
+    "contingency_b_set_not_DEG": 3603,
+    "contingency_c_DEG_not_set": 915,
+    "contingency_d_neither": 15825,
+    "odds_ratio": 2.4240955851908472,
+    "odds_ratio_ci95_low": 2.1618010930582834,
+    "odds_ratio_ci95_high": 2.7182146521300434,
+    "odds_ratio_ci_note": null,
+    "fisher_p_greater": 7.898461723554901e-48,
+    "fisher_p_two_sided": 9.630439076023493e-48,
+    "hypergeometric_p_upper": 7.898461723554901e-48,
+    "success_criterion": "OR>1 and Fisher greater p<0.05",
+    "passed_prespecified": true,
+    "n_DEG_up": 488,
+    "n_DEG_down": 932,
+    "tcga_direction_consistency": {
+      "n_external_overlap_DEG": 505,
+      "n_also_in_TCGA_matrix": 480,
+      "n_same_log2FC_sign": 480,
+      "n_opposite_log2FC_sign": 0,
+      "n_not_in_TCGA_matrix": 25,
+      "fraction_same_sign": 1.0
+    }
+  },
+  "sensitivity_enrichment_GSE30219_ge5": {
+    "cohort": "GSE30219",
+    "gene_set": "EDC_expression_ge5",
+    "N_background": 20848,
+    "K_set_in_background": 794,
+    "n_DEG": 1420,
+    "k_overlap": 153,
+    "n_overlap_up": 76,
+    "n_overlap_down": 77,
+    "n_set_not_on_array": 53,
+    "contingency_a_set_and_DEG": 153,
+    "contingency_b_set_not_DEG": 641,
+    "contingency_c_DEG_not_set": 1267,
+    "contingency_d_neither": 18787,
+    "odds_ratio": 3.5392742939393975,
+    "odds_ratio_ci95_low": 2.9406173082507983,
+    "odds_ratio_ci95_high": 4.259807113490558,
+    "odds_ratio_ci_note": null,
+    "fisher_p_greater": 7.277183161742749e-33,
+    "fisher_p_two_sided": 7.277183161742749e-33,
+    "hypergeometric_p_upper": 7.277183161742749e-33,
+    "success_criterion": "OR>1 and Fisher greater p<0.05",
+    "passed_prespecified": true,
+    "n_DEG_up": 488,
+    "n_DEG_down": 932,
+    "tcga_direction_consistency": {
+      "n_external_overlap_DEG": 153,
+      "n_also_in_TCGA_matrix": 149,
+      "n_same_log2FC_sign": 149,
+      "n_opposite_log2FC_sign": 0,
+      "n_not_in_TCGA_matrix": 4,
+      "fraction_same_sign": 1.0
+    }
+  },
+  "primary_OS_GSE68465_signature": {
+    "label": "GSE68465 OS, 6-gene signature (PRIMARY)",
+    "n": 442,
+    "n_events": 236,
+    "n_high": 221,
+    "n_low": 221,
+    "n_events_high": 138,
+    "n_events_low": 98,
+    "logrank_p": 5.896441933961482e-05,
+    "logrank_test_statistic": 16.135624131336627,
+    "univariate_cox_binary": {
+      "model": "GSE68465 OS, 6-gene signature (PRIMARY): univariate Cox, median split",
+      "n": 442,
+      "n_events": 236,
+      "covariates": [
+        "high"
+      ],
+      "converged": true,
+      "coefficients": {
+        "high": {
+          "HR": 1.6949800319319681,
+          "HR_ci95_low": 1.306358483625792,
+          "HR_ci95_high": 2.1992105112481957,
+          "p": 7.150404239943696e-05,
+          "coef": 0.5276709601919118
+        }
+      },
+      "focus": "high",
+      "HR": 1.6949800319319681,
+      "HR_ci95_low": 1.306358483625792,
+      "HR_ci95_high": 2.1992105112481957,
+      "p": 7.150404239943696e-05,
+      "concordance": 0.5979447607254497
+    },
+    "univariate_cox_continuous": {
+      "model": "GSE68465 OS, 6-gene signature (PRIMARY): univariate Cox, continuous score",
+      "n": 442,
+      "n_events": 236,
+      "covariates": [
+        "signature_score"
+      ],
+      "converged": true,
+      "coefficients": {
+        "signature_score": {
+          "HR": 1.4748066627550678,
+          "HR_ci95_low": 1.2408378251636145,
+          "HR_ci95_high": 1.7528919963573335,
+          "p": 1.0416119670449885e-05,
+          "coef": 0.38852690510230153
+        }
+      },
+      "focus": "signature_score",
+      "HR": 1.4748066627550678,
+      "HR_ci95_low": 1.2408378251636145,
+      "HR_ci95_high": 1.7528919963573335,
+      "p": 1.0416119670449885e-05,
+      "concordance": 0.630389151477628
+    },
+    "HR_binary": 1.6949800319319681,
+    "HR_binary_ci95_low": 1.306358483625792,
+    "HR_binary_ci95_high": 2.1992105112481957,
+    "cox_binary_p": 7.150404239943696e-05,
+    "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+    "passed_prespecified": true,
+    "multivariable_age_sex_stage_binary": {
+      "model": "GSE68465 multivariable: signature (median) + age + sex + stage (AJCC6 I/II/III)",
+      "n": 439,
+      "n_events": 235,
+      "covariates": [
+        "high",
+        "age_years",
+        "sex_Male",
+        "stage_group_II",
+        "stage_group_III"
+      ],
+      "converged": true,
+      "coefficients": {
+        "high": {
+          "HR": 1.4908585513230674,
+          "HR_ci95_low": 1.1418641333786808,
+          "HR_ci95_high": 1.946518114617062,
+          "p": 0.003336258325577442,
+          "coef": 0.3993521629543943
+        },
+        "age_years": {
+          "HR": 1.0294716358753495,
+          "HR_ci95_low": 1.015547194101157,
+          "HR_ci95_high": 1.0435869994302818,
+          "p": 2.9106025623841667e-05,
+          "coef": 0.02904569574661737
+        },
+        "sex_Male": {
+          "HR": 1.267672829421789,
+          "HR_ci95_low": 0.9756151558289569,
+          "HR_ci95_high": 1.6471601459376872,
+          "p": 0.07586591677260836,
+          "coef": 0.23718280176116482
+        },
+        "stage_group_II": {
+          "HR": 2.2659635769457824,
+          "HR_ci95_low": 1.6601812073906614,
+          "HR_ci95_high": 3.092789455263778,
+          "p": 2.5508083546952036e-07,
+          "coef": 0.8180000887545579
+        },
+        "stage_group_III": {
+          "HR": 4.27773222352591,
+          "HR_ci95_low": 3.0937734661244645,
+          "HR_ci95_high": 5.914781148832746,
+          "p": 1.478441263227565e-18,
+          "coef": 1.4534230148549265
+        }
+      },
+      "focus": "high",
+      "HR": 1.4908585513230674,
+      "HR_ci95_low": 1.1418641333786808,
+      "HR_ci95_high": 1.946518114617062,
+      "p": 0.003336258325577442,
+      "concordance": 0.7160075300743824
+    },
+    "multivariable_age_sex_stage_continuous": {
+      "model": "GSE68465 multivariable: signature (continuous) + age + sex + stage",
+      "n": 439,
+      "n_events": 235,
+      "covariates": [
+        "signature_score",
+        "age_years",
+        "sex_Male",
+        "stage_group_II",
+        "stage_group_III"
+      ],
+      "converged": true,
+      "coefficients": {
+        "signature_score": {
+          "HR": 1.4811387924515895,
+          "HR_ci95_low": 1.2298278798032523,
+          "HR_ci95_high": 1.7838041879941056,
+          "p": 3.463574336551702e-05,
+          "coef": 0.39281124625696723
+        },
+        "age_years": {
+          "HR": 1.0311437450730585,
+          "HR_ci95_low": 1.0171497942134997,
+          "HR_ci95_high": 1.0453302247634482,
+          "p": 1.0873338550979315e-05,
+          "coef": 0.03066861827760458
+        },
+        "sex_Male": {
+          "HR": 1.2507163941875166,
+          "HR_ci95_low": 0.9631611875460729,
+          "HR_ci95_high": 1.624122233034432,
+          "p": 0.09327456060218092,
+          "coef": 0.2237165024963426
+        },
+        "stage_group_II": {
+          "HR": 2.2596841551735722,
+          "HR_ci95_low": 1.6573997314432836,
+          "HR_ci95_high": 3.0808334189218103,
+          "p": 2.5411131139648456e-07,
+          "coef": 0.8152250491696688
+        },
+        "stage_group_III": {
+          "HR": 4.372610789708382,
+          "HR_ci95_low": 3.166891209843143,
+          "HR_ci95_high": 6.037379831314498,
+          "p": 3.150673131331955e-19,
+          "coef": 1.4753602654303044
+        }
+      },
+      "focus": "signature_score",
+      "HR": 1.4811387924515895,
+      "HR_ci95_low": 1.2298278798032523,
+      "HR_ci95_high": 1.7838041879941056,
+      "p": 3.463574336551702e-05,
+      "concordance": 0.7229024457436714
+    },
+    "multivariable_additional_smoking": {
+      "model": "GSE68465 multivariable additional: + smoking (Never/Former/Current/Unknown)",
+      "n": 439,
+      "n_events": 235,
+      "covariates": [
+        "high",
+        "age_years",
+        "sex_Male",
+        "stage_group_II",
+        "stage_group_III",
+        "smoking_Former",
+        "smoking_Never",
+        "smoking_Unknown"
+      ],
+      "converged": true,
+      "coefficients": {
+        "high": {
+          "HR": 1.4675698324255424,
+          "HR_ci95_low": 1.1162540967347327,
+          "HR_ci95_high": 1.9294542518103344,
+          "p": 0.0060010704683438314,
+          "coef": 0.38360785756786436
+        },
+        "age_years": {
+          "HR": 1.0307601416819208,
+          "HR_ci95_low": 1.0166620449289863,
+          "HR_ci95_high": 1.0450537373551174,
+          "p": 1.6198575376871327e-05,
+          "coef": 0.03029653168518133
+        },
+        "sex_Male": {
+          "HR": 1.293413991069579,
+          "HR_ci95_low": 0.9826668900136644,
+          "HR_ci95_high": 1.702428126250671,
+          "p": 0.06646997103410242,
+          "coef": 0.25728522725156056
+        },
+        "stage_group_II": {
+          "HR": 2.254616997349437,
+          "HR_ci95_low": 1.6512963644605991,
+          "HR_ci95_high": 3.0783679502603802,
+          "p": 3.110768020598741e-07,
+          "coef": 0.8129801125644095
+        },
+        "stage_group_III": {
+          "HR": 4.486463717060387,
+          "HR_ci95_low": 3.230576990179638,
+          "HR_ci95_high": 6.230576378673475,
+          "p": 3.288950152127428e-19,
+          "coef": 1.501064800586394
+        },
+        "smoking_Former": {
+          "HR": 0.689924306018692,
+          "HR_ci95_low": 0.412941862551382,
+          "HR_ci95_high": 1.1526938564533311,
+          "p": 0.15638287484421848,
+          "coef": -0.37117338883065853
+        },
+        "smoking_Never": {
+          "HR": 0.5790252375126969,
+          "HR_ci95_low": 0.2952947229036168,
+          "HR_ci95_high": 1.1353749311194634,
+          "p": 0.11174088378821069,
+          "coef": -0.546409214254245
+        },
+        "smoking_Unknown": {
+          "HR": 0.5678064397006106,
+          "HR_ci95_low": 0.32299736916254446,
+          "HR_ci95_high": 0.998163402387458,
+          "p": 0.049258114851556165,
+          "coef": -0.5659746935130215
+        }
+      },
+      "focus": "high",
+      "HR": 1.4675698324255424,
+      "HR_ci95_low": 1.1162540967347327,
+      "HR_ci95_high": 1.9294542518103344,
+      "p": 0.0060010704683438314,
+      "concordance": 0.7166350362729192
+    }
+  },
+  "secondary_OS_GSE31210": {
+    "OS_all226": {
+      "label": "GSE31210 OS_all226",
+      "n": 226,
+      "n_events": 35,
+      "n_high": 113,
+      "n_low": 113,
+      "n_events_high": 28,
+      "n_events_low": 7,
+      "logrank_p": 7.594692627027509e-05,
+      "logrank_test_statistic": 15.656603621247424,
+      "univariate_cox_binary": {
+        "model": "GSE31210 OS_all226: univariate Cox, median split",
+        "n": 226,
+        "n_events": 35,
+        "covariates": [
+          "high"
+        ],
+        "converged": true,
+        "coefficients": {
+          "high": {
+            "HR": 4.5882678842818505,
+            "HR_ci95_low": 2.0024226045932876,
+            "HR_ci95_high": 10.513366224313156,
+            "p": 0.00031661393849819494,
+            "coef": 1.5235025855926554
+          }
+        },
+        "focus": "high",
+        "HR": 4.5882678842818505,
+        "HR_ci95_low": 2.0024226045932876,
+        "HR_ci95_high": 10.513366224313156,
+        "p": 0.00031661393849819494,
+        "concordance": 0.6650337295213621
+      },
+      "univariate_cox_continuous": {
+        "model": "GSE31210 OS_all226: univariate Cox, continuous score",
+        "n": 226,
+        "n_events": 35,
+        "covariates": [
+          "signature_score"
+        ],
+        "converged": true,
+        "coefficients": {
+          "signature_score": {
+            "HR": 2.124980372897164,
+            "HR_ci95_low": 1.4797217792586528,
+            "HR_ci95_high": 3.0516152755827366,
+            "p": 4.463012553137311e-05,
+            "coef": 0.7537625660500379
+          }
+        },
+        "focus": "signature_score",
+        "HR": 2.124980372897164,
+        "HR_ci95_low": 1.4797217792586528,
+        "HR_ci95_high": 3.0516152755827366,
+        "p": 4.463012553137311e-05,
+        "concordance": 0.718920655316415
+      },
+      "HR_binary": 4.5882678842818505,
+      "HR_binary_ci95_low": 2.0024226045932876,
+      "HR_binary_ci95_high": 10.513366224313156,
+      "cox_binary_p": 0.00031661393849819494,
+      "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+      "passed_prespecified": true
+    },
+    "OS_geoPrognosis204": {
+      "label": "GSE31210 OS_geoPrognosis204",
+      "n": 204,
+      "n_events": 30,
+      "n_high": 102,
+      "n_low": 102,
+      "n_events_high": 25,
+      "n_events_low": 5,
+      "logrank_p": 7.497461158308022e-05,
+      "logrank_test_statistic": 15.680973063099389,
+      "univariate_cox_binary": {
+        "model": "GSE31210 OS_geoPrognosis204: univariate Cox, median split",
+        "n": 204,
+        "n_events": 30,
+        "covariates": [
+          "high"
+        ],
+        "converged": true,
+        "coefficients": {
+          "high": {
+            "HR": 5.598065640648034,
+            "HR_ci95_low": 2.141191050144112,
+            "HR_ci95_high": 14.635937748242908,
+            "p": 0.000443626937774644,
+            "coef": 1.7224211167565693
+          }
+        },
+        "focus": "high",
+        "HR": 5.598065640648034,
+        "HR_ci95_low": 2.141191050144112,
+        "HR_ci95_high": 14.635937748242908,
+        "p": 0.000443626937774644,
+        "concordance": 0.680365296803653
+      },
+      "univariate_cox_continuous": {
+        "model": "GSE31210 OS_geoPrognosis204: univariate Cox, continuous score",
+        "n": 204,
+        "n_events": 30,
+        "covariates": [
+          "signature_score"
+        ],
+        "converged": true,
+        "coefficients": {
+          "signature_score": {
+            "HR": 2.3353933081103584,
+            "HR_ci95_low": 1.571703162158379,
+            "HR_ci95_high": 3.4701602916397536,
+            "p": 2.6955610079903566e-05,
+            "coef": 0.8481803172406075
+          }
+        },
+        "focus": "signature_score",
+        "HR": 2.3353933081103584,
+        "HR_ci95_low": 1.571703162158379,
+        "HR_ci95_high": 3.4701602916397536,
+        "p": 2.6955610079903566e-05,
+        "concordance": 0.7382731423827315
+      },
+      "HR_binary": 5.598065640648034,
+      "HR_binary_ci95_low": 2.141191050144112,
+      "HR_binary_ci95_high": 14.635937748242908,
+      "cox_binary_p": 0.000443626937774644,
+      "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+      "passed_prespecified": true
+    },
+    "RFS_all226": {
+      "label": "GSE31210 RFS_all226",
+      "n": 226,
+      "n_events": 64,
+      "n_high": 113,
+      "n_low": 113,
+      "n_events_high": 51,
+      "n_events_low": 13,
+      "logrank_p": 7.0179699762814685e-09,
+      "logrank_test_statistic": 33.529820919872144,
+      "univariate_cox_binary": {
+        "model": "GSE31210 RFS_all226: univariate Cox, median split",
+        "n": 226,
+        "n_events": 64,
+        "covariates": [
+          "high"
+        ],
+        "converged": true,
+        "coefficients": {
+          "high": {
+            "HR": 5.0643588998531905,
+            "HR_ci95_low": 2.75095319552498,
+            "HR_ci95_high": 9.323216079518836,
+            "p": 1.8892682619113117e-07,
+            "coef": 1.6222275551293301
+          }
+        },
+        "focus": "high",
+        "HR": 5.0643588998531905,
+        "HR_ci95_low": 2.75095319552498,
+        "HR_ci95_high": 9.323216079518836,
+        "p": 1.8892682619113117e-07,
+        "concordance": 0.6778375097546172
+      },
+      "univariate_cox_continuous": {
+        "model": "GSE31210 RFS_all226: univariate Cox, continuous score",
+        "n": 226,
+        "n_events": 64,
+        "covariates": [
+          "signature_score"
+        ],
+        "converged": true,
+        "coefficients": {
+          "signature_score": {
+            "HR": 2.009639610170545,
+            "HR_ci95_low": 1.549913003096236,
+            "HR_ci95_high": 2.6057277761387074,
+            "p": 1.39167918047086e-07,
+            "coef": 0.6979554075724862
+          }
+        },
+        "focus": "signature_score",
+        "HR": 2.009639610170545,
+        "HR_ci95_low": 1.549913003096236,
+        "HR_ci95_high": 2.6057277761387074,
+        "p": 1.39167918047086e-07,
+        "concordance": 0.7099627156854245
+      },
+      "HR_binary": 5.0643588998531905,
+      "HR_binary_ci95_low": 2.75095319552498,
+      "HR_binary_ci95_high": 9.323216079518836,
+      "cox_binary_p": 1.8892682619113117e-07,
+      "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+      "passed_prespecified": true
+    },
+    "RFS_geoPrognosis204": {
+      "label": "GSE31210 RFS_geoPrognosis204",
+      "n": 204,
+      "n_events": 54,
+      "n_high": 102,
+      "n_low": 102,
+      "n_events_high": 45,
+      "n_events_low": 9,
+      "logrank_p": 2.5008067535106463e-09,
+      "logrank_test_statistic": 35.53833100652977,
+      "univariate_cox_binary": {
+        "model": "GSE31210 RFS_geoPrognosis204: univariate Cox, median split",
+        "n": 204,
+        "n_events": 54,
+        "covariates": [
+          "high"
+        ],
+        "converged": true,
+        "coefficients": {
+          "high": {
+            "HR": 6.619781261837313,
+            "HR_ci95_low": 3.232509714187141,
+            "HR_ci95_high": 13.55649567339102,
+            "p": 2.365882074337804e-07,
+            "coef": 1.8900623273844845
+          }
+        },
+        "focus": "high",
+        "HR": 6.619781261837313,
+        "HR_ci95_low": 3.232509714187141,
+        "HR_ci95_high": 13.55649567339102,
+        "p": 2.365882074337804e-07,
+        "concordance": 0.7039786896395375
+      },
+      "univariate_cox_continuous": {
+        "model": "GSE31210 RFS_geoPrognosis204: univariate Cox, continuous score",
+        "n": 204,
+        "n_events": 54,
+        "covariates": [
+          "signature_score"
+        ],
+        "converged": true,
+        "coefficients": {
+          "signature_score": {
+            "HR": 2.3313471642655226,
+            "HR_ci95_low": 1.7536084684982842,
+            "HR_ci95_high": 3.099425953949316,
+            "p": 5.685464503759228e-09,
+            "coef": 0.8464462825829526
+          }
+        },
+        "focus": "signature_score",
+        "HR": 2.3313471642655226,
+        "HR_ci95_low": 1.7536084684982842,
+        "HR_ci95_high": 3.099425953949316,
+        "p": 5.685464503759228e-09,
+        "concordance": 0.7543640897755611
+      },
+      "HR_binary": 6.619781261837313,
+      "HR_binary_ci95_low": 3.232509714187141,
+      "HR_binary_ci95_high": 13.55649567339102,
+      "cox_binary_p": 2.365882074337804e-07,
+      "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+      "passed_prespecified": true
+    }
+  },
+  "secondary_OS_GSE50081_signature": {
+    "label": "GSE50081 adenocarcinoma subgroup OS, 6-gene signature (secondary)",
+    "n": 128,
+    "n_events": 52,
+    "n_high": 64,
+    "n_low": 64,
+    "n_events_high": 34,
+    "n_events_low": 18,
+    "logrank_p": 0.001858452975729228,
+    "logrank_test_statistic": 9.684338359590152,
+    "univariate_cox_binary": {
+      "model": "GSE50081 adenocarcinoma subgroup OS, 6-gene signature (secondary): univariate Cox, median split",
+      "n": 128,
+      "n_events": 52,
+      "covariates": [
+        "high"
+      ],
+      "converged": true,
+      "coefficients": {
+        "high": {
+          "HR": 2.4120378506810303,
+          "HR_ci95_low": 1.3610181241394015,
+          "HR_ci95_high": 4.274687081626303,
+          "p": 0.0025639800678191422,
+          "coef": 0.8804719713956375
+        }
+      },
+      "focus": "high",
+      "HR": 2.4120378506810303,
+      "HR_ci95_low": 1.3610181241394015,
+      "HR_ci95_high": 4.274687081626303,
+      "p": 0.0025639800678191422,
+      "concordance": 0.6141427921782628
+    },
+    "univariate_cox_continuous": {
+      "model": "GSE50081 adenocarcinoma subgroup OS, 6-gene signature (secondary): univariate Cox, continuous score",
+      "n": 128,
+      "n_events": 52,
+      "covariates": [
+        "signature_score"
+      ],
+      "converged": true,
+      "coefficients": {
+        "signature_score": {
+          "HR": 1.4675199794067992,
+          "HR_ci95_low": 1.0865784087910608,
+          "HR_ci95_high": 1.9820151703127142,
+          "p": 0.012368042721076456,
+          "coef": 0.38357388721469354
+        }
+      },
+      "focus": "signature_score",
+      "HR": 1.4675199794067992,
+      "HR_ci95_low": 1.0865784087910608,
+      "HR_ci95_high": 1.9820151703127142,
+      "p": 0.012368042721076456,
+      "concordance": 0.6348340154615735
+    },
+    "HR_binary": 2.4120378506810303,
+    "HR_binary_ci95_low": 1.3610181241394015,
+    "HR_binary_ci95_high": 4.274687081626303,
+    "cox_binary_p": 0.0025639800678191422,
+    "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+    "passed_prespecified": true
+  },
+  "six_gene_direction": [
+    {
+      "cohort": "GSE31210",
+      "GeneSymbol": "CCNA2",
+      "present": true,
+      "mean_tumor": 8.72466137828358,
+      "mean_normal": 8.050119411126824,
+      "log2FC": 0.6745419671567561,
+      "t": 7.59398439708089,
+      "pvalue": 5.080238486612078e-09,
+      "FDR": 3.678805556404606e-08,
+      "direction": "up",
+      "meets_DEG": false,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE31210",
+      "GeneSymbol": "CDK1",
+      "present": true,
+      "mean_tumor": 10.56957348552966,
+      "mean_normal": 9.360488677193299,
+      "log2FC": 1.2090848083363603,
+      "t": 9.249485531342366,
+      "pvalue": 7.724974409128631e-11,
+      "FDR": 8.431951124686581e-10,
+      "direction": "up",
+      "meets_DEG": true,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE31210",
+      "GeneSymbol": "SLC2A1",
+      "present": true,
+      "mean_tumor": 9.171861977546799,
+      "mean_normal": 7.68599876367645,
+      "log2FC": 1.4858632138703491,
+      "t": 12.572456705235144,
+      "pvalue": 1.6731569565986636e-16,
+      "FDR": 6.581504949277158e-15,
+      "direction": "up",
+      "meets_DEG": true,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE31210",
+      "GeneSymbol": "DLGAP5",
+      "present": true,
+      "mean_tumor": 8.10258391296936,
+      "mean_normal": 6.020520328253223,
+      "log2FC": 2.0820635847161366,
+      "t": 10.269528034720175,
+      "pvalue": 2.4117388650479393e-11,
+      "FDR": 2.918162034737054e-10,
+      "direction": "up",
+      "meets_DEG": true,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE31210",
+      "GeneSymbol": "RRM2",
+      "present": true,
+      "mean_tumor": 10.850568506512097,
+      "mean_normal": 8.931761300485492,
+      "log2FC": 1.9188072060266048,
+      "t": 11.222601673877065,
+      "pvalue": 9.140346582171498e-13,
+      "FDR": 1.4957452554561333e-11,
+      "direction": "up",
+      "meets_DEG": true,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE31210",
+      "GeneSymbol": "LDHA",
+      "present": true,
+      "mean_tumor": 14.188772072950679,
+      "mean_normal": 13.680470331365978,
+      "log2FC": 0.5083017415847007,
+      "t": 8.980564885861167,
+      "pvalue": 1.3953753431219485e-09,
+      "FDR": 1.150743083599936e-08,
+      "direction": "up",
+      "meets_DEG": false,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE30219",
+      "GeneSymbol": "CCNA2",
+      "present": true,
+      "mean_tumor": 6.688597021176472,
+      "mean_normal": 5.442042021428572,
+      "log2FC": 1.2465549997479002,
+      "t": 6.015757055629293,
+      "pvalue": 2.1819793483949847e-06,
+      "FDR": 1.9161712491718045e-05,
+      "direction": "up",
+      "meets_DEG": true,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE30219",
+      "GeneSymbol": "CDK1",
+      "present": true,
+      "mean_tumor": 8.08271328823529,
+      "mean_normal": 6.709500271428571,
+      "log2FC": 1.3732130168067185,
+      "t": 6.110492372104706,
+      "pvalue": 1.1163592175174662e-06,
+      "FDR": 1.0931620783486447e-05,
+      "direction": "up",
+      "meets_DEG": true,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE30219",
+      "GeneSymbol": "SLC2A1",
+      "present": true,
+      "mean_tumor": 7.100158037647059,
+      "mean_normal": 5.544832564285715,
+      "log2FC": 1.5553254733613446,
+      "t": 7.43420285628639,
+      "pvalue": 4.2497266719524543e-08,
+      "FDR": 6.921742316942561e-07,
+      "direction": "up",
+      "meets_DEG": true,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE30219",
+      "GeneSymbol": "DLGAP5",
+      "present": true,
+      "mean_tumor": 6.24214192117647,
+      "mean_normal": 3.8286453357142856,
+      "log2FC": 2.413496585462185,
+      "t": 9.78603126296934,
+      "pvalue": 5.657650862212635e-12,
+      "FDR": 3.931690172513634e-10,
+      "direction": "up",
+      "meets_DEG": true,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE30219",
+      "GeneSymbol": "RRM2",
+      "present": true,
+      "mean_tumor": 8.39560312352941,
+      "mean_normal": 6.202613042857143,
+      "log2FC": 2.192990080672267,
+      "t": 7.407803859917949,
+      "pvalue": 2.290034851540914e-07,
+      "FDR": 2.8691494341902027e-06,
+      "direction": "up",
+      "meets_DEG": true,
+      "consistent_with_TCGA_up": true
+    },
+    {
+      "cohort": "GSE30219",
+      "GeneSymbol": "LDHA",
+      "present": true,
+      "mean_tumor": 12.665768217647056,
+      "mean_normal": 11.871492392857146,
+      "log2FC": 0.79427582478991,
+      "t": 10.452317948170922,
+      "pvalue": 1.519097524098106e-09,
+      "FDR": 4.2797493489726105e-08,
+      "direction": "up",
+      "meets_DEG": false,
+      "consistent_with_TCGA_up": true
+    }
+  ],
+  "single_gene_OS_GSE68465": [
+    {
+      "cohort": "GSE68465",
+      "GeneSymbol": "CCNA2",
+      "present": true,
+      "n": 442,
+      "n_events": 236,
+      "n_high": 221,
+      "n_low": 221,
+      "median_expr": 7.77503351812897,
+      "logrank_p": 0.006459522567547967,
+      "HR": 1.4300651405616964,
+      "HR_ci95_low": 1.1038909501687146,
+      "HR_ci95_high": 1.8526162443284644,
+      "cox_p": 0.006763139986851544,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.00775142708105756,
+      "cox_FDR": 0.008115767984221853
+    },
+    {
+      "cohort": "GSE68465",
+      "GeneSymbol": "CDK1",
+      "present": true,
+      "n": 442,
+      "n_events": 236,
+      "n_high": 221,
+      "n_low": 221,
+      "median_expr": 8.867824225413608,
+      "logrank_p": 0.0030964500273598624,
+      "HR": 1.4743130473526598,
+      "HR_ci95_low": 1.1381636918502676,
+      "HR_ci95_high": 1.9097419616863305,
+      "cox_p": 0.003280434649241233,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.004644675041039794,
+      "cox_FDR": 0.0049206519738618495
+    },
+    {
+      "cohort": "GSE68465",
+      "GeneSymbol": "SLC2A1",
+      "present": true,
+      "n": 442,
+      "n_events": 236,
+      "n_high": 221,
+      "n_low": 221,
+      "median_expr": 9.645744821372208,
+      "logrank_p": 0.0015348188131188271,
+      "HR": 1.5125066740830126,
+      "HR_ci95_low": 1.1689777544934674,
+      "HR_ci95_high": 1.9569888565902906,
+      "cox_p": 0.0016455662453360405,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.0032740388847537823,
+      "cox_FDR": 0.003540146765014871
+    },
+    {
+      "cohort": "GSE68465",
+      "GeneSymbol": "DLGAP5",
+      "present": true,
+      "n": 442,
+      "n_events": 236,
+      "n_high": 221,
+      "n_low": 221,
+      "median_expr": 7.506177188390295,
+      "logrank_p": 0.0016370194423768912,
+      "HR": 1.5142317946463653,
+      "HR_ci95_low": 1.1674158769118363,
+      "HR_ci95_high": 1.964079787901593,
+      "cox_p": 0.0017700733825074355,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.0032740388847537823,
+      "cox_FDR": 0.003540146765014871
+    },
+    {
+      "cohort": "GSE68465",
+      "GeneSymbol": "RRM2",
+      "present": true,
+      "n": 442,
+      "n_events": 236,
+      "n_high": 221,
+      "n_low": 221,
+      "median_expr": 9.55501263706513,
+      "logrank_p": 0.0003706273893503793,
+      "HR": 1.5954267315466366,
+      "HR_ci95_low": 1.2308012738787626,
+      "HR_ci95_high": 2.0680726529572246,
+      "cox_p": 0.00041780331560776845,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.002223764336102276,
+      "cox_FDR": 0.0025068198936466107
+    },
+    {
+      "cohort": "GSE68465",
+      "GeneSymbol": "LDHA",
+      "present": true,
+      "n": 442,
+      "n_events": 236,
+      "n_high": 221,
+      "n_low": 221,
+      "median_expr": 13.58107694386376,
+      "logrank_p": 0.11160107072512812,
+      "HR": 1.2313653555352395,
+      "HR_ci95_low": 0.9522845397767137,
+      "HR_ci95_high": 1.592234857837712,
+      "cox_p": 0.11248449182322763,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.11160107072512812,
+      "cox_FDR": 0.11248449182322763
+    }
+  ],
+  "single_gene_OS_GSE50081": [
+    {
+      "cohort": "GSE50081",
+      "GeneSymbol": "CCNA2",
+      "present": true,
+      "n": 128,
+      "n_events": 52,
+      "n_high": 64,
+      "n_low": 64,
+      "median_expr": 5.15806116,
+      "logrank_p": 0.047056207118842466,
+      "HR": 1.7422373516480565,
+      "HR_ci95_low": 1.0005517804101394,
+      "HR_ci95_high": 3.0337170438429353,
+      "cox_p": 0.049772569642567294,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.0705843106782637,
+      "cox_FDR": 0.07465885446385094
+    },
+    {
+      "cohort": "GSE50081",
+      "GeneSymbol": "CDK1",
+      "present": true,
+      "n": 128,
+      "n_events": 52,
+      "n_high": 64,
+      "n_low": 64,
+      "median_expr": 5.8860097095,
+      "logrank_p": 0.0983251897742944,
+      "HR": 1.5856117159362815,
+      "HR_ci95_low": 0.9139540431488188,
+      "HR_ci95_high": 2.750865355387479,
+      "cox_p": 0.10102973670716313,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.0983251897742944,
+      "cox_FDR": 0.10102973670716313
+    },
+    {
+      "cohort": "GSE50081",
+      "GeneSymbol": "SLC2A1",
+      "present": true,
+      "n": 128,
+      "n_events": 52,
+      "n_high": 64,
+      "n_low": 64,
+      "median_expr": 7.0349527185,
+      "logrank_p": 0.00898923705041161,
+      "HR": 2.0804112242814283,
+      "HR_ci95_low": 1.1867358939576176,
+      "HR_ci95_high": 3.647071672941851,
+      "cox_p": 0.010535924659625363,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.01797847410082322,
+      "cox_FDR": 0.021071849319250727
+    },
+    {
+      "cohort": "GSE50081",
+      "GeneSymbol": "DLGAP5",
+      "present": true,
+      "n": 128,
+      "n_events": 52,
+      "n_high": 64,
+      "n_low": 64,
+      "median_expr": 3.5990814745,
+      "logrank_p": 0.007902776962086364,
+      "HR": 2.114609489324411,
+      "HR_ci95_low": 1.2015894175074457,
+      "HR_ci95_high": 3.7213820521294143,
+      "cox_p": 0.009410524684161349,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.01797847410082322,
+      "cox_FDR": 0.021071849319250727
+    },
+    {
+      "cohort": "GSE50081",
+      "GeneSymbol": "RRM2",
+      "present": true,
+      "n": 128,
+      "n_events": 52,
+      "n_high": 64,
+      "n_low": 64,
+      "median_expr": 8.1025617795,
+      "logrank_p": 0.005959053230172473,
+      "HR": 2.168720240057158,
+      "HR_ci95_low": 1.232299628012432,
+      "HR_ci95_high": 3.816723930380127,
+      "cox_p": 0.007269471256368716,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.01797847410082322,
+      "cox_FDR": 0.021071849319250727
+    },
+    {
+      "cohort": "GSE50081",
+      "GeneSymbol": "LDHA",
+      "present": true,
+      "n": 128,
+      "n_events": 52,
+      "n_high": 64,
+      "n_low": 64,
+      "median_expr": 12.58801802,
+      "logrank_p": 0.07731663168982544,
+      "HR": 1.6323391619997805,
+      "HR_ci95_low": 0.9426297872824017,
+      "HR_ci95_high": 2.8266994908785765,
+      "cox_p": 0.0802779598999129,
+      "direction_consistent_TCGA": true,
+      "logrank_FDR": 0.09277995802779053,
+      "cox_FDR": 0.09633355187989548
+    }
+  ],
+  "primary_tests": {
+    "enrichment_GSE31210_ge3_passed": true,
+    "OS_GSE68465_signature_passed": true,
+    "both_primary_passed": true
+  },
+  "descriptive_single_gene_GSE68465": {
+    "n_present": 6,
+    "n_HR_gt1_and_logrank_FDR_lt_0.05": 5,
+    "note": "Descriptive only; not a success line."
+  }
+}

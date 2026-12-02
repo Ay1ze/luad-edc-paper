@@ -1,0 +1,230 @@
+{
+  "timestamp_AsiaShanghai": "2026-11-06T02:27:24.290323+08:00",
+  "pipeline": "Python IVW/Wald (statsmodels/scipy); not TwoSampleMR R package",
+  "r_available": true,
+  "r_version": "4.4.3 (micromamba env mr)",
+  "TwoSampleMR_used": false,
+  "TwoSampleMR_reason": "OpenGWAS API requires JWT (unavailable); used public FTP eQTL + FinnGen sumstats instead",
+  "exposure_primary": {
+    "source": "eQTLGen cis-eQTL significant (FDR<0.05 file 2019-12-11)",
+    "tissue": "whole blood (multi-cohort EUR)",
+    "window": "cis as defined by eQTLGen",
+    "IV_pvalue": 5e-08,
+    "F_min": 10,
+    "clump": "distance \u00b110kb keep lead by p (no 1000G LD panel)",
+    "url": "https://download.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2019-12-11-cis-eQTLsFDR0.05-ProbeLevel-CohortInfoRemoved-BonferroniAdded.txt.gz"
+  },
+  "exposure_gtex_lung_scan": {
+    "source": "eQTL Catalogue GTEx_V8/ge/Lung.tsv.gz",
+    "window_bp": 1000000,
+    "per_gene_min_p_and_n_5e8": {
+      "CCNA2": {
+        "min_p": 0.001572,
+        "n_5e8": 0
+      },
+      "CDK1": {
+        "min_p": 5.985e-05,
+        "n_5e8": 0
+      },
+      "SLC2A1": {
+        "min_p": 1.678e-06,
+        "n_5e8": 0
+      },
+      "DLGAP5": {
+        "min_p": 8.726e-05,
+        "n_5e8": 0
+      },
+      "RRM2": {
+        "min_p": 8.063e-05,
+        "n_5e8": 0
+      },
+      "LDHA": {
+        "min_p": 3.131e-13,
+        "n_5e8": 114
+      }
+    },
+    "note": "Only LDHA had p<5e-8 cis-eQTLs in GTEx Lung; other OS genes lacked GW-significant lung cis-IVs"
+  },
+  "outcome": {
+    "id": "FinnGen_R9_C3_LUNG_NONSMALL_EXALLC",
+    "url": "https://storage.googleapis.com/finngen-public-data-r9/summary_stats/finngen_R9_C3_LUNG_NONSMALL_EXALLC.gz",
+    "trait": "Lung cancer (non-small cell), exclude all cancers",
+    "population": "Finnish (European ancestry)",
+    "build": "GRCh38",
+    "note": "IEU OpenGWAS ieu-a-966 (McKay 2017) not queried: API JWT required since 2024; FinnGen used as public EUR-ancestry lung cancer outcome",
+    "ieu_opengwas_attempt": {
+      "preferred_id": "ieu-a-966",
+      "trait": "Lung cancer (McKay et al. 2017; EUR)",
+      "status": "unavailable_in_this_run",
+      "http_probe": "GET https://api.opengwas.io/api/gwasinfo/ieu-a-966 -> 404/unauthorized without OPENGWAS_JWT",
+      "substitute": "FinnGen_R9_C3_LUNG_NONSMALL_EXALLC"
+    }
+  },
+  "software": {
+    "python": "3.13.5",
+    "pandas": "2.3.3",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "genes": [
+    {
+      "gene": "CCNA2",
+      "exposure_source": "eQTLGen_blood",
+      "outcome_id": "FinnGen_R9_C3_LUNG_NONSMALL_EXALLC",
+      "n_iv": 16,
+      "method": "IVW",
+      "beta": -0.6639132056735001,
+      "se": 0.06642776646576586,
+      "OR": 0.5148327410787311,
+      "OR_LCI95": 0.45198258531946967,
+      "OR_UCI95": 0.5864224859444431,
+      "pval": 1.610762889554369e-23,
+      "FDR": 6.443051558217476e-23,
+      "mean_F": 92.0670963975,
+      "Q": 4.570975214348183,
+      "Q_pval": 0.9951777747851341,
+      "egger_intercept": 0.008285055331780275,
+      "egger_intercept_p": 0.1509607162656336,
+      "status": "ok",
+      "reason": ""
+    },
+    {
+      "gene": "CDK1",
+      "exposure_source": "eQTLGen_blood",
+      "outcome_id": "FinnGen_R9_C3_LUNG_NONSMALL_EXALLC",
+      "n_iv": 0,
+      "method": "NA",
+      "beta": null,
+      "se": null,
+      "OR": null,
+      "OR_LCI95": null,
+      "OR_UCI95": null,
+      "pval": null,
+      "FDR": null,
+      "mean_F": null,
+      "Q": null,
+      "Q_pval": null,
+      "egger_intercept": null,
+      "egger_intercept_p": null,
+      "status": "failed",
+      "reason": "No genome-wide significant cis-eQTL IV (p<5e-08) with F>=10 after 10kb distance clumping in eQTLGen whole blood"
+    },
+    {
+      "gene": "SLC2A1",
+      "exposure_source": "eQTLGen_blood",
+      "outcome_id": "FinnGen_R9_C3_LUNG_NONSMALL_EXALLC",
+      "n_iv": 7,
+      "method": "IVW",
+      "beta": -0.08585409013632322,
+      "se": 0.10729596284977778,
+      "OR": 0.9177281270374615,
+      "OR_LCI95": 0.7436727617061735,
+      "OR_UCI95": 1.1325208593406193,
+      "pval": 0.4236172784170642,
+      "FDR": 0.5706496252723819,
+      "mean_F": 82.78485853714287,
+      "Q": 2.56027742603111,
+      "Q_pval": 0.8616616059241973,
+      "egger_intercept": 0.006621239635772368,
+      "egger_intercept_p": 0.3774776363440444,
+      "status": "ok",
+      "reason": ""
+    },
+    {
+      "gene": "DLGAP5",
+      "exposure_source": "eQTLGen_blood",
+      "outcome_id": "FinnGen_R9_C3_LUNG_NONSMALL_EXALLC",
+      "n_iv": 22,
+      "method": "IVW",
+      "beta": 0.039228792813244574,
+      "se": 0.06637000044030886,
+      "OR": 1.040008402880308,
+      "OR_LCI95": 0.9131488223060228,
+      "OR_UCI95": 1.184492003538025,
+      "pval": 0.5544788029653618,
+      "FDR": 0.5706496252723819,
+      "mean_F": 51.950158834090914,
+      "Q": 0.3955606084125839,
+      "Q_pval": 0.9999999999999971,
+      "egger_intercept": -0.011537161850494573,
+      "egger_intercept_p": 0.06898682749292419,
+      "status": "ok",
+      "reason": ""
+    },
+    {
+      "gene": "RRM2",
+      "exposure_source": "eQTLGen_blood",
+      "outcome_id": "FinnGen_R9_C3_LUNG_NONSMALL_EXALLC",
+      "n_iv": 0,
+      "method": "NA",
+      "beta": null,
+      "se": null,
+      "OR": null,
+      "OR_LCI95": null,
+      "OR_UCI95": null,
+      "pval": null,
+      "FDR": null,
+      "mean_F": null,
+      "Q": null,
+      "Q_pval": null,
+      "egger_intercept": null,
+      "egger_intercept_p": null,
+      "status": "failed",
+      "reason": "No genome-wide significant cis-eQTL IV (p<5e-08) with F>=10 after 10kb distance clumping in eQTLGen whole blood"
+    },
+    {
+      "gene": "LDHA",
+      "exposure_source": "eQTLGen_blood",
+      "outcome_id": "FinnGen_R9_C3_LUNG_NONSMALL_EXALLC",
+      "n_iv": 18,
+      "method": "IVW",
+      "beta": 0.027274012658859318,
+      "se": 0.04809425516714065,
+      "OR": 1.0276493531191702,
+      "OR_LCI95": 0.9352038730037227,
+      "OR_UCI95": 1.1292331260074298,
+      "pval": 0.5706496252723819,
+      "FDR": 0.5706496252723819,
+      "mean_F": 146.45047312388886,
+      "Q": 16.202008509524052,
+      "Q_pval": 0.5095621413052573,
+      "egger_intercept": -0.026950487239936396,
+      "egger_intercept_p": 0.0002641489039847359,
+      "status": "ok",
+      "reason": ""
+    }
+  ],
+  "sensitivity_gtex_lung": [
+    {
+      "gene": "LDHA",
+      "exposure_source": "GTEx_v8_Lung",
+      "outcome_id": "FinnGen_R9_C3_LUNG_NONSMALL_EXALLC",
+      "n_iv": 12,
+      "method": "IVW",
+      "beta": -0.04158430148915909,
+      "se": 0.058272301524325415,
+      "OR": 0.9592684641727072,
+      "OR_LCI95": 0.8557320201069385,
+      "OR_UCI95": 1.0753319552554197,
+      "pval": 0.47546195690986415,
+      "mean_F": 42.467777542009536,
+      "Q": 1.4020430910826525,
+      "Q_pval": 0.9997267146921921,
+      "status": "ok",
+      "note": "sensitivity tissue-matched lung eQTL"
+    }
+  ],
+  "log": [
+    "start 2026-11-06T02:23:50.482596+08:00",
+    "eQTLGen CCNA2: n_IV_after_clump_F10=16",
+    "eQTLGen CDK1: n_IV_after_clump_F10=0",
+    "eQTLGen SLC2A1: n_IV_after_clump_F10=7",
+    "eQTLGen DLGAP5: n_IV_after_clump_F10=22",
+    "eQTLGen RRM2: n_IV_after_clump_F10=0",
+    "eQTLGen LDHA: n_IV_after_clump_F10=18",
+    "GTEx Lung LDHA IVs after clump: 13",
+    "Looking up 76 rsids in FinnGen\u2026",
+    "FinnGen matched: 75"
+  ],
+  "delivery_note": "Pipeline complete 2026-11-06 Asia/Shanghai; no fabricated OR/p; CDK1/RRM2 NA with IV reason."
+}

@@ -1,0 +1,176 @@
+{
+  "GSE31210": {
+    "n_tumor": 226,
+    "n_normal": 20,
+    "n_os_events_all226": 35,
+    "n_os_alive_all226": 191,
+    "n_rfs_events_all226": 64,
+    "n_geo_prognosis_set": 204,
+    "n_os_events_prognosis204": 30,
+    "discrepancies_vs_plan": [],
+    "series": "GSE31210",
+    "n_analysis_samples_for_collapse": 246,
+    "n_probes_in_matrix": 54675,
+    "n_probes_kept_after_filter": 42894,
+    "n_genes_after_collapse": 20848,
+    "n_dropped_blank": 9505,
+    "n_dropped_multigene": 2214,
+    "n_dropped_affx": 62,
+    "signature": {
+      "genes_requested": [
+        "CCNA2",
+        "CDK1",
+        "SLC2A1",
+        "DLGAP5",
+        "RRM2",
+        "LDHA"
+      ],
+      "genes_present": [
+        "CCNA2",
+        "CDK1",
+        "SLC2A1",
+        "DLGAP5",
+        "RRM2",
+        "LDHA"
+      ],
+      "genes_missing": [],
+      "complete_6gene": true,
+      "n_samples": 226,
+      "n_high": 113,
+      "n_low": 113,
+      "median_score": -0.08719458485754492
+    },
+    "n_genes_tested_DEG": 20848,
+    "n_DEG": 1975
+  },
+  "GSE68465": {
+    "n_luad": 443,
+    "n_stratagene_normal_excluded_from_all_analyses": 19,
+    "n_os_analysis": 442,
+    "n_dead_among_luad": 236,
+    "n_alive_among_luad": 207,
+    "n_dead_in_os_analysis": 236,
+    "n_alive_in_os_analysis": 206,
+    "n_missing_os_time": 1,
+    "stage_group_counts": {
+      "I": 276,
+      "II": 95,
+      "III": 68,
+      "<NA>": 3
+    },
+    "smoking_counts": {
+      "Former": 268,
+      "Unknown": 93,
+      "Never": 49,
+      "Current": 32
+    },
+    "discrepancies_vs_plan": [
+      "Excluded 1 LUAD sample(s) without usable OS time from survival analysis: ['GSM1672389']. Survival n=442 (plan quoted 443 LUAD / 236 dead / 207 alive before applying the time filter)."
+    ],
+    "series": "GSE68465",
+    "n_analysis_samples_for_collapse": 443,
+    "n_probes_in_matrix": 22283,
+    "n_probes_kept_after_filter": 19923,
+    "n_genes_after_collapse": 12502,
+    "n_dropped_blank": 1069,
+    "n_dropped_multigene": 1223,
+    "n_dropped_affx": 68,
+    "signature": {
+      "genes_requested": [
+        "CCNA2",
+        "CDK1",
+        "SLC2A1",
+        "DLGAP5",
+        "RRM2",
+        "LDHA"
+      ],
+      "genes_present": [
+        "CCNA2",
+        "CDK1",
+        "SLC2A1",
+        "DLGAP5",
+        "RRM2",
+        "LDHA"
+      ],
+      "genes_missing": [],
+      "complete_6gene": true,
+      "n_samples": 442,
+      "n_high": 221,
+      "n_low": 221,
+      "median_score": 0.01781707273217977
+    },
+    "n_single_gene_FDR05_and_HR_gt1": 5
+  },
+  "GSE30219": {
+    "n_ADC": 85,
+    "n_NTL": 14,
+    "n_other_excluded": 208,
+    "histology_counts": {
+      "ADC": 85,
+      "SQC": 61,
+      "LCNE": 56,
+      "BAS": 39,
+      "CARCI": 24,
+      "SCC": 21,
+      "NTL": 14,
+      "Other": 4,
+      "LCC": 3
+    },
+    "ADC_DEAD": 45,
+    "discrepancies_vs_plan": [],
+    "series": "GSE30219",
+    "n_analysis_samples_for_collapse": 99,
+    "n_probes_in_matrix": 54675,
+    "n_probes_kept_after_filter": 42894,
+    "n_genes_after_collapse": 20848,
+    "n_dropped_blank": 9505,
+    "n_dropped_multigene": 2214,
+    "n_dropped_affx": 62,
+    "n_genes_tested_DEG": 20848,
+    "n_DEG": 1420
+  },
+  "GSE50081": {
+    "n_adenocarcinoma": 127,
+    "n_nsclc_favor_adenocarcinoma": 1,
+    "n_adeno_subgroup": 128,
+    "n_os_analysis": 128,
+    "n_dead": 52,
+    "n_alive": 76,
+    "n_dead_adenocarcinoma_only": 51,
+    "n_alive_adenocarcinoma_only": 76,
+    "time_unit": "GEO 'survival time' treated as years (series text refers to three-year OS); converted to months as years*12",
+    "discrepancies_vs_plan": [],
+    "series": "GSE50081",
+    "n_analysis_samples_for_collapse": 128,
+    "n_probes_in_matrix": 54675,
+    "n_probes_kept_after_filter": 42894,
+    "n_genes_after_collapse": 20848,
+    "n_dropped_blank": 9505,
+    "n_dropped_multigene": 2214,
+    "n_dropped_affx": 62,
+    "signature": {
+      "genes_requested": [
+        "CCNA2",
+        "CDK1",
+        "SLC2A1",
+        "DLGAP5",
+        "RRM2",
+        "LDHA"
+      ],
+      "genes_present": [
+        "CCNA2",
+        "CDK1",
+        "SLC2A1",
+        "DLGAP5",
+        "RRM2",
+        "LDHA"
+      ],
+      "genes_missing": [],
+      "complete_6gene": true,
+      "n_samples": 128,
+      "n_high": 64,
+      "n_low": 64,
+      "median_score": -0.14872171231514503
+    }
+  }
+}

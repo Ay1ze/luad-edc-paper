@@ -1,0 +1,46 @@
+{
+  "timezone": "Asia/Shanghai",
+  "started": "2026-11-12T19:51:08+08:00",
+  "os_genes": [
+    "CCNA2",
+    "CDK1",
+    "SLC2A1",
+    "DLGAP5",
+    "RRM2",
+    "LDHA"
+  ],
+  "edc_thresholds": {
+    "primary": 3,
+    "strict_sensitivity": 5
+  },
+  "deg": {
+    "test": "Welch two-sample t-test, two-sided",
+    "abs_log2FC": 1.0,
+    "fdr": "Benjamini-Hochberg",
+    "fdr_cutoff": 0.05,
+    "log2FC_definition": "mean(tumor)-mean(normal) on the log2 intensity scale"
+  },
+  "probe_collapse": "Among official GPL probes with a single Gene symbol (drop blank, '///' multi-gene, AFFX), keep the probe with the highest mean expression in that series' analysis samples.",
+  "signature": "Per-gene z-score (population SD) within analysis samples, then mean; high = score >= median.",
+  "enrichment_success": "Locked >=3-EDC set in GSE31210: OR>1 and Fisher greater p<0.05 (hypergeometric also reported).",
+  "os_success": "GSE68465 6-gene signature, median split: HR>1 and (log-rank p<0.05 or univariate Cox p<0.05).",
+  "already_log2": {
+    "GSE31210": false,
+    "GSE68465": false,
+    "GSE30219": true,
+    "GSE50081": true
+  },
+  "platforms": {
+    "GSE31210": "GPL570",
+    "GSE68465": "GPL96",
+    "GSE30219": "GPL570",
+    "GSE50081": "GPL570"
+  },
+  "gpl_annot": "Official NCBI GEO GPL*.annot.gz, Annotation_date = Aug 09 2016",
+  "excluded": [
+    "Do not use KM-plotter",
+    "Do not treat GSE68465 Stratagene Normal as biological normal",
+    "Do not mix GTEx and TCGA",
+    "Do not change genes, EDC thresholds, primary cohorts, or DEG cutoffs after seeing results"
+  ]
+}

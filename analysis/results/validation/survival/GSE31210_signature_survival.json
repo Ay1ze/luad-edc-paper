@@ -1,0 +1,262 @@
+{
+  "OS_all226": {
+    "label": "GSE31210 OS_all226",
+    "n": 226,
+    "n_events": 35,
+    "n_high": 113,
+    "n_low": 113,
+    "n_events_high": 28,
+    "n_events_low": 7,
+    "logrank_p": 7.594692627027509e-05,
+    "logrank_test_statistic": 15.656603621247424,
+    "univariate_cox_binary": {
+      "model": "GSE31210 OS_all226: univariate Cox, median split",
+      "n": 226,
+      "n_events": 35,
+      "covariates": [
+        "high"
+      ],
+      "converged": true,
+      "coefficients": {
+        "high": {
+          "HR": 4.5882678842818505,
+          "HR_ci95_low": 2.0024226045932876,
+          "HR_ci95_high": 10.513366224313156,
+          "p": 0.00031661393849819494,
+          "coef": 1.5235025855926554
+        }
+      },
+      "focus": "high",
+      "HR": 4.5882678842818505,
+      "HR_ci95_low": 2.0024226045932876,
+      "HR_ci95_high": 10.513366224313156,
+      "p": 0.00031661393849819494,
+      "concordance": 0.6650337295213621
+    },
+    "univariate_cox_continuous": {
+      "model": "GSE31210 OS_all226: univariate Cox, continuous score",
+      "n": 226,
+      "n_events": 35,
+      "covariates": [
+        "signature_score"
+      ],
+      "converged": true,
+      "coefficients": {
+        "signature_score": {
+          "HR": 2.124980372897164,
+          "HR_ci95_low": 1.4797217792586528,
+          "HR_ci95_high": 3.0516152755827366,
+          "p": 4.463012553137311e-05,
+          "coef": 0.7537625660500379
+        }
+      },
+      "focus": "signature_score",
+      "HR": 2.124980372897164,
+      "HR_ci95_low": 1.4797217792586528,
+      "HR_ci95_high": 3.0516152755827366,
+      "p": 4.463012553137311e-05,
+      "concordance": 0.718920655316415
+    },
+    "HR_binary": 4.5882678842818505,
+    "HR_binary_ci95_low": 2.0024226045932876,
+    "HR_binary_ci95_high": 10.513366224313156,
+    "cox_binary_p": 0.00031661393849819494,
+    "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+    "passed_prespecified": true
+  },
+  "OS_geoPrognosis204": {
+    "label": "GSE31210 OS_geoPrognosis204",
+    "n": 204,
+    "n_events": 30,
+    "n_high": 102,
+    "n_low": 102,
+    "n_events_high": 25,
+    "n_events_low": 5,
+    "logrank_p": 7.497461158308022e-05,
+    "logrank_test_statistic": 15.680973063099389,
+    "univariate_cox_binary": {
+      "model": "GSE31210 OS_geoPrognosis204: univariate Cox, median split",
+      "n": 204,
+      "n_events": 30,
+      "covariates": [
+        "high"
+      ],
+      "converged": true,
+      "coefficients": {
+        "high": {
+          "HR": 5.598065640648034,
+          "HR_ci95_low": 2.141191050144112,
+          "HR_ci95_high": 14.635937748242908,
+          "p": 0.000443626937774644,
+          "coef": 1.7224211167565693
+        }
+      },
+      "focus": "high",
+      "HR": 5.598065640648034,
+      "HR_ci95_low": 2.141191050144112,
+      "HR_ci95_high": 14.635937748242908,
+      "p": 0.000443626937774644,
+      "concordance": 0.680365296803653
+    },
+    "univariate_cox_continuous": {
+      "model": "GSE31210 OS_geoPrognosis204: univariate Cox, continuous score",
+      "n": 204,
+      "n_events": 30,
+      "covariates": [
+        "signature_score"
+      ],
+      "converged": true,
+      "coefficients": {
+        "signature_score": {
+          "HR": 2.3353933081103584,
+          "HR_ci95_low": 1.571703162158379,
+          "HR_ci95_high": 3.4701602916397536,
+          "p": 2.6955610079903566e-05,
+          "coef": 0.8481803172406075
+        }
+      },
+      "focus": "signature_score",
+      "HR": 2.3353933081103584,
+      "HR_ci95_low": 1.571703162158379,
+      "HR_ci95_high": 3.4701602916397536,
+      "p": 2.6955610079903566e-05,
+      "concordance": 0.7382731423827315
+    },
+    "HR_binary": 5.598065640648034,
+    "HR_binary_ci95_low": 2.141191050144112,
+    "HR_binary_ci95_high": 14.635937748242908,
+    "cox_binary_p": 0.000443626937774644,
+    "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+    "passed_prespecified": true
+  },
+  "RFS_all226": {
+    "label": "GSE31210 RFS_all226",
+    "n": 226,
+    "n_events": 64,
+    "n_high": 113,
+    "n_low": 113,
+    "n_events_high": 51,
+    "n_events_low": 13,
+    "logrank_p": 7.0179699762814685e-09,
+    "logrank_test_statistic": 33.529820919872144,
+    "univariate_cox_binary": {
+      "model": "GSE31210 RFS_all226: univariate Cox, median split",
+      "n": 226,
+      "n_events": 64,
+      "covariates": [
+        "high"
+      ],
+      "converged": true,
+      "coefficients": {
+        "high": {
+          "HR": 5.0643588998531905,
+          "HR_ci95_low": 2.75095319552498,
+          "HR_ci95_high": 9.323216079518836,
+          "p": 1.8892682619113117e-07,
+          "coef": 1.6222275551293301
+        }
+      },
+      "focus": "high",
+      "HR": 5.0643588998531905,
+      "HR_ci95_low": 2.75095319552498,
+      "HR_ci95_high": 9.323216079518836,
+      "p": 1.8892682619113117e-07,
+      "concordance": 0.6778375097546172
+    },
+    "univariate_cox_continuous": {
+      "model": "GSE31210 RFS_all226: univariate Cox, continuous score",
+      "n": 226,
+      "n_events": 64,
+      "covariates": [
+        "signature_score"
+      ],
+      "converged": true,
+      "coefficients": {
+        "signature_score": {
+          "HR": 2.009639610170545,
+          "HR_ci95_low": 1.549913003096236,
+          "HR_ci95_high": 2.6057277761387074,
+          "p": 1.39167918047086e-07,
+          "coef": 0.6979554075724862
+        }
+      },
+      "focus": "signature_score",
+      "HR": 2.009639610170545,
+      "HR_ci95_low": 1.549913003096236,
+      "HR_ci95_high": 2.6057277761387074,
+      "p": 1.39167918047086e-07,
+      "concordance": 0.7099627156854245
+    },
+    "HR_binary": 5.0643588998531905,
+    "HR_binary_ci95_low": 2.75095319552498,
+    "HR_binary_ci95_high": 9.323216079518836,
+    "cox_binary_p": 1.8892682619113117e-07,
+    "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+    "passed_prespecified": true
+  },
+  "RFS_geoPrognosis204": {
+    "label": "GSE31210 RFS_geoPrognosis204",
+    "n": 204,
+    "n_events": 54,
+    "n_high": 102,
+    "n_low": 102,
+    "n_events_high": 45,
+    "n_events_low": 9,
+    "logrank_p": 2.5008067535106463e-09,
+    "logrank_test_statistic": 35.53833100652977,
+    "univariate_cox_binary": {
+      "model": "GSE31210 RFS_geoPrognosis204: univariate Cox, median split",
+      "n": 204,
+      "n_events": 54,
+      "covariates": [
+        "high"
+      ],
+      "converged": true,
+      "coefficients": {
+        "high": {
+          "HR": 6.619781261837313,
+          "HR_ci95_low": 3.232509714187141,
+          "HR_ci95_high": 13.55649567339102,
+          "p": 2.365882074337804e-07,
+          "coef": 1.8900623273844845
+        }
+      },
+      "focus": "high",
+      "HR": 6.619781261837313,
+      "HR_ci95_low": 3.232509714187141,
+      "HR_ci95_high": 13.55649567339102,
+      "p": 2.365882074337804e-07,
+      "concordance": 0.7039786896395375
+    },
+    "univariate_cox_continuous": {
+      "model": "GSE31210 RFS_geoPrognosis204: univariate Cox, continuous score",
+      "n": 204,
+      "n_events": 54,
+      "covariates": [
+        "signature_score"
+      ],
+      "converged": true,
+      "coefficients": {
+        "signature_score": {
+          "HR": 2.3313471642655226,
+          "HR_ci95_low": 1.7536084684982842,
+          "HR_ci95_high": 3.099425953949316,
+          "p": 5.685464503759228e-09,
+          "coef": 0.8464462825829526
+        }
+      },
+      "focus": "signature_score",
+      "HR": 2.3313471642655226,
+      "HR_ci95_low": 1.7536084684982842,
+      "HR_ci95_high": 3.099425953949316,
+      "p": 5.685464503759228e-09,
+      "concordance": 0.7543640897755611
+    },
+    "HR_binary": 6.619781261837313,
+    "HR_binary_ci95_low": 3.232509714187141,
+    "HR_binary_ci95_high": 13.55649567339102,
+    "cox_binary_p": 2.365882074337804e-07,
+    "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+    "passed_prespecified": true
+  }
+}

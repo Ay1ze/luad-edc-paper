@@ -1,0 +1,257 @@
+{
+  "label": "GSE68465 OS, 6-gene signature (PRIMARY)",
+  "n": 442,
+  "n_events": 236,
+  "n_high": 221,
+  "n_low": 221,
+  "n_events_high": 138,
+  "n_events_low": 98,
+  "logrank_p": 5.896441933961482e-05,
+  "logrank_test_statistic": 16.135624131336627,
+  "univariate_cox_binary": {
+    "model": "GSE68465 OS, 6-gene signature (PRIMARY): univariate Cox, median split",
+    "n": 442,
+    "n_events": 236,
+    "covariates": [
+      "high"
+    ],
+    "converged": true,
+    "coefficients": {
+      "high": {
+        "HR": 1.6949800319319681,
+        "HR_ci95_low": 1.306358483625792,
+        "HR_ci95_high": 2.1992105112481957,
+        "p": 7.150404239943696e-05,
+        "coef": 0.5276709601919118
+      }
+    },
+    "focus": "high",
+    "HR": 1.6949800319319681,
+    "HR_ci95_low": 1.306358483625792,
+    "HR_ci95_high": 2.1992105112481957,
+    "p": 7.150404239943696e-05,
+    "concordance": 0.5979447607254497
+  },
+  "univariate_cox_continuous": {
+    "model": "GSE68465 OS, 6-gene signature (PRIMARY): univariate Cox, continuous score",
+    "n": 442,
+    "n_events": 236,
+    "covariates": [
+      "signature_score"
+    ],
+    "converged": true,
+    "coefficients": {
+      "signature_score": {
+        "HR": 1.4748066627550678,
+        "HR_ci95_low": 1.2408378251636145,
+        "HR_ci95_high": 1.7528919963573335,
+        "p": 1.0416119670449885e-05,
+        "coef": 0.38852690510230153
+      }
+    },
+    "focus": "signature_score",
+    "HR": 1.4748066627550678,
+    "HR_ci95_low": 1.2408378251636145,
+    "HR_ci95_high": 1.7528919963573335,
+    "p": 1.0416119670449885e-05,
+    "concordance": 0.630389151477628
+  },
+  "HR_binary": 1.6949800319319681,
+  "HR_binary_ci95_low": 1.306358483625792,
+  "HR_binary_ci95_high": 2.1992105112481957,
+  "cox_binary_p": 7.150404239943696e-05,
+  "success_criterion": "high expression worse OS (HR>1) and (log-rank p<0.05 or univariate Cox p<0.05)",
+  "passed_prespecified": true,
+  "multivariable_age_sex_stage_binary": {
+    "model": "GSE68465 multivariable: signature (median) + age + sex + stage (AJCC6 I/II/III)",
+    "n": 439,
+    "n_events": 235,
+    "covariates": [
+      "high",
+      "age_years",
+      "sex_Male",
+      "stage_group_II",
+      "stage_group_III"
+    ],
+    "converged": true,
+    "coefficients": {
+      "high": {
+        "HR": 1.4908585513230674,
+        "HR_ci95_low": 1.1418641333786808,
+        "HR_ci95_high": 1.946518114617062,
+        "p": 0.003336258325577442,
+        "coef": 0.3993521629543943
+      },
+      "age_years": {
+        "HR": 1.0294716358753495,
+        "HR_ci95_low": 1.015547194101157,
+        "HR_ci95_high": 1.0435869994302818,
+        "p": 2.9106025623841667e-05,
+        "coef": 0.02904569574661737
+      },
+      "sex_Male": {
+        "HR": 1.267672829421789,
+        "HR_ci95_low": 0.9756151558289569,
+        "HR_ci95_high": 1.6471601459376872,
+        "p": 0.07586591677260836,
+        "coef": 0.23718280176116482
+      },
+      "stage_group_II": {
+        "HR": 2.2659635769457824,
+        "HR_ci95_low": 1.6601812073906614,
+        "HR_ci95_high": 3.092789455263778,
+        "p": 2.5508083546952036e-07,
+        "coef": 0.8180000887545579
+      },
+      "stage_group_III": {
+        "HR": 4.27773222352591,
+        "HR_ci95_low": 3.0937734661244645,
+        "HR_ci95_high": 5.914781148832746,
+        "p": 1.478441263227565e-18,
+        "coef": 1.4534230148549265
+      }
+    },
+    "focus": "high",
+    "HR": 1.4908585513230674,
+    "HR_ci95_low": 1.1418641333786808,
+    "HR_ci95_high": 1.946518114617062,
+    "p": 0.003336258325577442,
+    "concordance": 0.7160075300743824
+  },
+  "multivariable_age_sex_stage_continuous": {
+    "model": "GSE68465 multivariable: signature (continuous) + age + sex + stage",
+    "n": 439,
+    "n_events": 235,
+    "covariates": [
+      "signature_score",
+      "age_years",
+      "sex_Male",
+      "stage_group_II",
+      "stage_group_III"
+    ],
+    "converged": true,
+    "coefficients": {
+      "signature_score": {
+        "HR": 1.4811387924515895,
+        "HR_ci95_low": 1.2298278798032523,
+        "HR_ci95_high": 1.7838041879941056,
+        "p": 3.463574336551702e-05,
+        "coef": 0.39281124625696723
+      },
+      "age_years": {
+        "HR": 1.0311437450730585,
+        "HR_ci95_low": 1.0171497942134997,
+        "HR_ci95_high": 1.0453302247634482,
+        "p": 1.0873338550979315e-05,
+        "coef": 0.03066861827760458
+      },
+      "sex_Male": {
+        "HR": 1.2507163941875166,
+        "HR_ci95_low": 0.9631611875460729,
+        "HR_ci95_high": 1.624122233034432,
+        "p": 0.09327456060218092,
+        "coef": 0.2237165024963426
+      },
+      "stage_group_II": {
+        "HR": 2.2596841551735722,
+        "HR_ci95_low": 1.6573997314432836,
+        "HR_ci95_high": 3.0808334189218103,
+        "p": 2.5411131139648456e-07,
+        "coef": 0.8152250491696688
+      },
+      "stage_group_III": {
+        "HR": 4.372610789708382,
+        "HR_ci95_low": 3.166891209843143,
+        "HR_ci95_high": 6.037379831314498,
+        "p": 3.150673131331955e-19,
+        "coef": 1.4753602654303044
+      }
+    },
+    "focus": "signature_score",
+    "HR": 1.4811387924515895,
+    "HR_ci95_low": 1.2298278798032523,
+    "HR_ci95_high": 1.7838041879941056,
+    "p": 3.463574336551702e-05,
+    "concordance": 0.7229024457436714
+  },
+  "multivariable_additional_smoking": {
+    "model": "GSE68465 multivariable additional: + smoking (Never/Former/Current/Unknown)",
+    "n": 439,
+    "n_events": 235,
+    "covariates": [
+      "high",
+      "age_years",
+      "sex_Male",
+      "stage_group_II",
+      "stage_group_III",
+      "smoking_Former",
+      "smoking_Never",
+      "smoking_Unknown"
+    ],
+    "converged": true,
+    "coefficients": {
+      "high": {
+        "HR": 1.4675698324255424,
+        "HR_ci95_low": 1.1162540967347327,
+        "HR_ci95_high": 1.9294542518103344,
+        "p": 0.0060010704683438314,
+        "coef": 0.38360785756786436
+      },
+      "age_years": {
+        "HR": 1.0307601416819208,
+        "HR_ci95_low": 1.0166620449289863,
+        "HR_ci95_high": 1.0450537373551174,
+        "p": 1.6198575376871327e-05,
+        "coef": 0.03029653168518133
+      },
+      "sex_Male": {
+        "HR": 1.293413991069579,
+        "HR_ci95_low": 0.9826668900136644,
+        "HR_ci95_high": 1.702428126250671,
+        "p": 0.06646997103410242,
+        "coef": 0.25728522725156056
+      },
+      "stage_group_II": {
+        "HR": 2.254616997349437,
+        "HR_ci95_low": 1.6512963644605991,
+        "HR_ci95_high": 3.0783679502603802,
+        "p": 3.110768020598741e-07,
+        "coef": 0.8129801125644095
+      },
+      "stage_group_III": {
+        "HR": 4.486463717060387,
+        "HR_ci95_low": 3.230576990179638,
+        "HR_ci95_high": 6.230576378673475,
+        "p": 3.288950152127428e-19,
+        "coef": 1.501064800586394
+      },
+      "smoking_Former": {
+        "HR": 0.689924306018692,
+        "HR_ci95_low": 0.412941862551382,
+        "HR_ci95_high": 1.1526938564533311,
+        "p": 0.15638287484421848,
+        "coef": -0.37117338883065853
+      },
+      "smoking_Never": {
+        "HR": 0.5790252375126969,
+        "HR_ci95_low": 0.2952947229036168,
+        "HR_ci95_high": 1.1353749311194634,
+        "p": 0.11174088378821069,
+        "coef": -0.546409214254245
+      },
+      "smoking_Unknown": {
+        "HR": 0.5678064397006106,
+        "HR_ci95_low": 0.32299736916254446,
+        "HR_ci95_high": 0.998163402387458,
+        "p": 0.049258114851556165,
+        "coef": -0.5659746935130215
+      }
+    },
+    "focus": "high",
+    "HR": 1.4675698324255424,
+    "HR_ci95_low": 1.1162540967347327,
+    "HR_ci95_high": 1.9294542518103344,
+    "p": 0.0060010704683438314,
+    "concordance": 0.7166350362729192
+  }
+}

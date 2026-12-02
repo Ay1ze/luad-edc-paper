@@ -1,0 +1,18 @@
+{
+  "expression_source": "UCSC Xena TCGA Hub HiSeqV2 (IlluminaHiSeq pancan normalized)",
+  "expression_url": "https://tcga.xenahubs.net/download/TCGA.LUAD.sampleMap/HiSeqV2.gz",
+  "n_genes_in_matrix": 20530,
+  "n_samples_in_matrix": 576,
+  "n_tumor_01": 515,
+  "n_normal_11": 59,
+  "test": "Welch two-sample t-test (two-sided)",
+  "multiple_testing": "Benjamini-Hochberg FDR",
+  "deg_thresholds": {
+    "abs_log2FC": 1.0,
+    "FDR": 0.05
+  },
+  "n_genes_tested": 20197,
+  "n_DEG": 4426,
+  "n_up": 1814,
+  "n_down": 2612
+}

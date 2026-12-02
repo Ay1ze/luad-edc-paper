@@ -1,0 +1,91 @@
+{
+  "source_file": "CTD_chem_gene_ixns.tsv.gz",
+  "source_url": "https://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz",
+  "ctd_report_created": "Thu Oct 29 12:43:06 EDT 2026",
+  "organism_filter": "Homo sapiens (OrganismID=9606)",
+  "n_ixn_rows_scanned_noncomment": 3190383,
+  "n_human_ixns_selected_EDCs": 59331,
+  "n_unique_genes": 16385,
+  "genes_per_EDC": {
+    "BPA": 11660,
+    "BPS": 5245,
+    "BPF": 3772,
+    "DEHP": 2427,
+    "DBP": 185,
+    "DINP": 86,
+    "PCB-153": 316,
+    "TCDD": 4329,
+    "DDT": 273,
+    "DDE": 2303,
+    "chlorpyrifos": 199,
+    "BDE-47": 1766,
+    "PFOS": 3808
+  },
+  "chemical_map": {
+    "BPA": {
+      "ChemicalID": "C006780",
+      "ChemicalName": "bisphenol A",
+      "CAS": "80-05-7"
+    },
+    "BPS": {
+      "ChemicalID": "C543008",
+      "ChemicalName": "bisphenol S",
+      "CAS": ""
+    },
+    "BPF": {
+      "ChemicalID": "C000611646",
+      "ChemicalName": "bisphenol F",
+      "CAS": ""
+    },
+    "DEHP": {
+      "ChemicalID": "D004051",
+      "ChemicalName": "Diethylhexyl Phthalate",
+      "CAS": "117-81-7"
+    },
+    "DBP": {
+      "ChemicalID": "D003993",
+      "ChemicalName": "Dibutyl Phthalate",
+      "CAS": "84-74-2"
+    },
+    "DINP": {
+      "ChemicalID": "C012125",
+      "ChemicalName": "diisononyl phthalate",
+      "CAS": "28553-12-0"
+    },
+    "PCB-153": {
+      "ChemicalID": "C014024",
+      "ChemicalName": "2,4,5,2',4',5'-hexachlorobiphenyl",
+      "CAS": "35065-27-1"
+    },
+    "TCDD": {
+      "ChemicalID": "D013749",
+      "ChemicalName": "Tetrachlorodibenzodioxin",
+      "CAS": "1746-01-6"
+    },
+    "DDT": {
+      "ChemicalID": "D003634",
+      "ChemicalName": "DDT",
+      "CAS": "50-29-3"
+    },
+    "DDE": {
+      "ChemicalID": "D003633",
+      "ChemicalName": "Dichlorodiphenyl Dichloroethylene",
+      "CAS": "72-55-9"
+    },
+    "chlorpyrifos": {
+      "ChemicalID": "D004390",
+      "ChemicalName": "Chlorpyrifos",
+      "CAS": "2921-88-2"
+    },
+    "BDE-47": {
+      "ChemicalID": "C511295",
+      "ChemicalName": "2,2',4,4'-tetrabromodiphenyl ether",
+      "CAS": ""
+    },
+    "PFOS": {
+      "ChemicalID": "C076994",
+      "ChemicalName": "perfluorooctane sulfonic acid",
+      "CAS": "1763-23-1"
+    }
+  }
+}

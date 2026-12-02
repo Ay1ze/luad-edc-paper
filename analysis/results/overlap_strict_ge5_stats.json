@@ -1,0 +1,12 @@
+{
+  "definition": "CTD human expression interactions to >=5 of 13 EDCs \u2229 LUAD DEG",
+  "n_edc_strict": 847,
+  "n_edc_strict_in_bg": 798,
+  "n_DEG": 4426,
+  "n_overlap_strict": 271,
+  "n_up": 137,
+  "n_down": 134,
+  "hypergeometric_pval": 9.849767398012998e-16,
+  "fisher_OR": 1.8866293553638993,
+  "fisher_pval": 9.849767398012998e-16
+}

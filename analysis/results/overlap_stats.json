@@ -1,0 +1,25 @@
+{
+  "edc_definition": "genes with CTD curated human InteractionActions containing 'expression' to >= 3 of the 13 EDCs",
+  "n_edc_core": 4477,
+  "n_edc_core_in_bg": 4034,
+  "n_DEG": 4426,
+  "n_overlap": 1076,
+  "n_overlap_up": 505,
+  "n_overlap_down": 571,
+  "hypergeometric": {
+    "N": 20197,
+    "K": 4034,
+    "n": 4426,
+    "k": 1076,
+    "pval": 5.848194261268964e-16
+  },
+  "fisher_exact_greater": {
+    "odds_ratio": 1.3912978716962854,
+    "pval": 5.848194261268964e-16
+  },
+  "sensitivity_broad_ge3_any_ixn": {
+    "n_edc_broad": 5469,
+    "n_overlap_broad": 1310
+  },
+  "MR_status": "Performed separately in 06_mr_eqtl_lung.py (Python IVW/Wald; eQTLGen blood cis-eQTL \u2192 FinnGen R9 lung cancer). See analysis/results/mr_summary.json and top-level mr block in this file."
+}
